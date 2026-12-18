@@ -1,0 +1,3537 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>人生生命線・底氣預算表｜浪漫的小漫🌹Ashley</title>
+<style>
+  :root {
+    /* 森林晚宴版（深森木 × 玫瑰香檳火） */
+    --bg: #1E2D26;
+    --card: #26382F;
+    --card-2: #2F4439;
+    --input-bg: #1C2A23;
+    --ink: #F7F2EB;
+    --muted: #B0BDB5;
+    --line: #3F574B;
+    --need: #7CA4D4;
+    --need-bg: #253749;
+    --want: #E598AB;
+    --want-bg: #462D35;
+    --future: #E6B562;
+    --future-bg: #443724;
+    --safe: #4FB58A;
+    --safe-bg: #1F4233;
+    --risk: #E87D64;
+    --risk-bg: #4B2E28;
+    --grad: #1A3327;
+    --gold-grad: #D97E62;
+    --wood-grad: #257A5A;
+    --sticky-bg: rgba(30, 45, 38, 0.94);
+    --hero-ink: #FAF6F0;
+    --hero-gold: #F7D49A;
+    --risk-text: #F7B1A1;
+    --safe-text: #9AE2C3;
+    --future-text: #F7D49A;
+    --chart-grid: #344A40;
+    --chart-zero: #5F7569;
+    --donut-track: #344A40;
+  }
+
+  body.theme-light {
+    /* 香檳米白高訂版（Dior／Chanel 暖象牙白 × 溫潤香檳金 × 松木綠） */
+    --bg: #FAF7F2;
+    --card: #FFFFFF;
+    --card-2: #FDFBF7;
+    --input-bg: #F6F3EC;
+    --ink: #1B1917;
+    --muted: #6B5847;
+    --line: #DDD1C1;
+    --need: #4A688A;
+    --need-bg: #F4F6F9;
+    --want: #A85D6E;
+    --want-bg: #FAF3F5;
+    --future: #A37B36;
+    --future-bg: #FAF5EA;
+    --safe: #1E5E44;
+    --safe-bg: #F3F5F0;
+    --risk: #C25A45;
+    --risk-bg: #FBF2EF;
+    --grad: #FDFBF7;
+    --gold-grad: #A37B36;
+    --wood-grad: #1E5E44;
+    --sticky-bg: rgba(250, 247, 242, 0.96);
+    --hero-ink: #23201D;
+    --hero-gold: #9A722C;
+    --risk-text: #B04833;
+    --safe-text: #1E5E44;
+    --future-text: #8A6422;
+    --chart-grid: #EDE7DC;
+    --chart-zero: #B0A79A;
+    --donut-track: #EFEAE0;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg);
+    background-image: none;
+    background-attachment: fixed;
+    color: var(--ink);
+    font-family: 'Helvetica Neue', 'Arial', 'PingFang HK', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    min-height: 100vh;
+  }
+
+  .num {
+    font-family: 'Helvetica Neue', 'Arial', sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .wrap {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 20px 16px 110px;
+  }
+
+  /* Header */
+  .header {
+    text-align: left;
+    padding: 8px 0 18px;
+  }
+  .badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 4px;
+    background: transparent;
+    border: 1px solid rgba(200, 162, 90, 0.55);
+    color: var(--future);
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-family: 'Georgia', 'Songti TC', 'Noto Serif TC', serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.32;
+    letter-spacing: 0.05em;
+    margin: 0 0 10px;
+    color: var(--ink);
+  }
+  h1 .hl {
+    position: relative;
+    display: inline-block;
+    color: var(--future);
+    border-bottom: 1.5px solid var(--future);
+    padding-bottom: 2px;
+  }
+  .sub {
+    font-size: 13.5px;
+    color: var(--muted);
+    margin: 0 0 16px;
+  }
+
+  /* Top Action Bar */
+  .tools {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 0 4px;
+    border-top: 1px solid var(--line);
+    margin-bottom: 4px;
+  }
+  .tools-grp {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 7px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.18s ease, border-color 0.18s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .btn:active { transform: scale(0.96); }
+  .btn-gold {
+    background: var(--future-bg);
+    border-color: rgba(201, 138, 46, 0.55);
+    color: var(--future);
+  }
+  body.theme-light .btn-gold {
+    color: #8A5812;
+  }
+  .btn-ghost { color: var(--muted); }
+  .curr-switch {
+    display: inline-flex;
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 2px;
+  }
+  .curr-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.18s, color 0.18s;
+  }
+  .curr-btn.active {
+    background: var(--future);
+    color: #14131A;
+  }
+
+  /* Cards */
+  .card {
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 24px rgba(34, 38, 35, 0.06);
+  }
+  .card::before {
+    display: none;
+  }
+  .eyebrow-en {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--future);
+    margin-bottom: 2px;
+    opacity: 0.9;
+  }
+  .card-head {
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .card-head.base { background: var(--card-2); }
+  .card-head.profile { background: #224B3B; border-bottom-color: #346B55; }
+  .card-head.profile .eyebrow-en { color: #E6B562; }
+  .card-head.need { background: var(--need-bg); }
+  .card-head.want { background: var(--want-bg); }
+  .card-head.future { background: var(--future-bg); }
+  .card-head.need .eyebrow-en { color: var(--need); }
+  .card-head.want .eyebrow-en { color: var(--want); }
+  .card-head.future .eyebrow-en { color: var(--future); }
+
+  .head-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .icon-box {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    background: rgba(255, 255, 255, 0.08);
+    flex-shrink: 0;
+  }
+  .head-title {
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.25;
+  }
+  .head-sub {
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .head-sum {
+    font-size: 17px;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .card-head.need .head-sum { color: var(--need); }
+  .card-head.want .head-sum { color: var(--want); }
+  .card-head.future .head-sum { color: var(--future); }
+
+  .card-body { padding: 12px 16px 14px; }
+
+  /* Quick Profile & Income Grid */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .field-box {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 9px 11px;
+  }
+  .field-box label {
+    display: block;
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .field-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .field-prefix {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--future);
+  }
+  .field-box input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: var(--ink);
+    font-size: 16px;
+    font-weight: 700;
+    outline: none;
+    padding: 0;
+  }
+  .field-box input::placeholder { color: #5f5a6d; font-weight: 500; }
+
+  /* Expense Rows */
+  .item-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 0;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.07);
+  }
+  .item-row:last-of-type { border-bottom: none; }
+  .item-label {
+    flex: 1;
+    min-width: 0;
+  }
+  .item-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .item-hint {
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .money-wrap {
+    display: flex;
+    align-items: center;
+    background: var(--input-bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 6px 10px;
+    width: 132px;
+    flex-shrink: 0;
+    transition: border-color 0.15s;
+  }
+  .money-wrap:focus-within { border-color: var(--future); }
+  .money-wrap span {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .money-wrap input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: var(--ink);
+    font-size: 15px;
+    font-weight: 700;
+    text-align: right;
+    outline: none;
+  }
+  .sub-note-input {
+    width: 100%;
+    margin-top: 6px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 6px 10px;
+    color: var(--ink);
+    font-size: 12px;
+    outline: none;
+  }
+  .sub-note-input::placeholder { color: #676274; }
+
+  .custom-name-input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--line);
+    color: var(--ink);
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 3px 0;
+    outline: none;
+  }
+  .del-btn {
+    border: none;
+    background: rgba(255, 123, 123, 0.14);
+    color: var(--risk);
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .add-btn {
+    width: 100%;
+    margin-top: 8px;
+    padding: 8px;
+    border: 1px dashed var(--line);
+    border-radius: 10px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+  }
+  .add-btn:hover { color: var(--future); border-color: var(--future); }
+
+  /* Donut Result Section */
+  .result-box {
+    padding: 18px 16px;
+  }
+  .big-kpi-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .kpi-tile {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 12px 14px;
+    text-align: left;
+  }
+  .kpi-tile .k-lbl { font-size: 11.5px; color: var(--muted); margin-bottom: 3px; }
+  .kpi-tile .k-val { font-size: 21px; font-weight: 800; color: var(--ink); }
+  .kpi-tile.good .k-val { color: var(--safe); }
+  .kpi-tile.bad .k-val { color: var(--risk); }
+
+  .donut-wrap {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
+  }
+  .donut-svg-box {
+    width: 128px;
+    height: 128px;
+    flex-shrink: 0;
+    position: relative;
+  }
+  .donut-center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    pointer-events: none;
+  }
+  .donut-center .dc-top { font-size: 10.5px; color: var(--muted); }
+  .donut-center .dc-val { font-size: 15px; font-weight: 800; color: var(--ink); }
+  .legend {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .leg-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+  .leg-left { display: flex; align-items: center; gap: 7px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  .leg-right { text-align: right; }
+  .leg-amt { font-weight: 700; color: var(--ink); font-size: 13.5px; }
+  .leg-pct { font-size: 11px; color: var(--muted); }
+
+  /* Interactive Lifeline Chart Section */
+  .lifeline-card {
+    padding: 16px;
+  }
+  .sec-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .sec-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--ink);
+  }
+  .sec-badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--risk-bg);
+    color: var(--risk);
+  }
+  .sec-badge.safe {
+    background: var(--safe-bg);
+    color: var(--safe);
+  }
+
+  .lifeline-kpis {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .lk-box {
+    background: var(--input-bg);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 8px 10px;
+    text-align: left;
+  }
+  .lk-box .lbl { font-size: 10.5px; color: var(--muted); }
+  .lk-box .val { font-size: 14.5px; font-weight: 800; margin-top: 2px; }
+
+  .chart-frame {
+    background: var(--input-bg);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 10px 8px 6px;
+    margin-bottom: 10px;
+  }
+  .chart-frame svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .slider-panel {
+    background: rgba(227, 182, 91, 0.08);
+    border: 1px solid rgba(227, 182, 91, 0.3);
+    border-radius: 12px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+  }
+  .slider-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12.5px;
+    margin-bottom: 6px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .slider-age-tag {
+    font-weight: 800;
+    color: var(--future);
+    font-size: 14px;
+  }
+  .slider-vals {
+    display: flex;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .chart-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: flex-start;
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .chart-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .leg-line {
+    width: 14px;
+    height: 3px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+  .stage-pill {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--ink);
+  }
+  .stage-pill.work { background: var(--need-bg); color: var(--need); }
+  .stage-pill.retire { background: var(--future-bg); color: var(--future); }
+  .stage-pill.danger { background: var(--risk-bg); color: var(--risk-text); }
+  .inspect-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+    margin: 8px 0 10px;
+  }
+  .ig-box {
+    background: var(--input-bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 7px 10px;
+    text-align: left;
+  }
+  .ig-lbl { font-size: 10px; color: var(--muted); }
+  .ig-val { font-size: 13px; font-weight: 800; margin-top: 2px; color: var(--ink); }
+  .jump-row {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+  }
+  .jump-btn {
+    flex: 1;
+    min-width: 68px;
+    border: 1px solid var(--line);
+    background: var(--input-bg);
+    color: var(--muted);
+    border-radius: 8px;
+    padding: 6px 4px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.15s;
+  }
+  .jump-btn.active {
+    background: rgba(227, 182, 91, 0.18);
+    border-color: var(--future);
+    color: var(--future);
+  }
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--future);
+    cursor: pointer;
+    height: 6px;
+  }
+
+  .toggle-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .tog-btn {
+    border: 1px solid var(--line);
+    background: var(--input-bg);
+    color: var(--muted);
+    border-radius: 10px;
+    padding: 8px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.15s;
+  }
+  .tog-btn.on-risk {
+    background: var(--risk-bg);
+    border-color: var(--risk);
+    color: var(--risk-text);
+  }
+  .tog-btn.on-safe {
+    background: var(--safe-bg);
+    border-color: var(--safe);
+    color: var(--safe-text);
+  }
+
+  /* Monthly Plan & Delay Cost Simulator */
+  .plan-sim {
+    margin-top: 12px;
+    background: var(--future-bg);
+    border: 1px solid rgba(230, 181, 98, 0.45);
+    border-radius: 14px;
+    padding: 12px 13px;
+    text-align: left;
+  }
+  body.theme-light .plan-sim {
+    background: #F9F2DE;
+    border-color: #DEC996;
+  }
+  .ps-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .ps-title {
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--future-text);
+  }
+  .ps-sub {
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .ps-input-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 9px;
+  }
+  .ps-money {
+    display: flex;
+    align-items: center;
+    background: var(--input-bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 6px 10px;
+    width: 148px;
+  }
+  .ps-money span {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+    font-weight: 700;
+  }
+  .ps-money input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: var(--safe-text);
+    font-size: 15px;
+    font-weight: 800;
+    outline: none;
+    text-align: right;
+  }
+  .ps-chips {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    flex: 1;
+  }
+  .ps-chip {
+    border: 1px solid var(--line);
+    background: var(--input-bg);
+    color: var(--muted);
+    border-radius: 8px;
+    padding: 5px 8px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .ps-chip.active {
+    background: var(--safe);
+    border-color: var(--safe);
+    color: #14131A;
+  }
+  .ps-delay-row {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  .ps-delay-btn {
+    flex: 1;
+    border: 1px solid var(--line);
+    background: var(--input-bg);
+    color: var(--muted);
+    border-radius: 9px;
+    padding: 6px 6px;
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.15s;
+  }
+  .ps-delay-btn.active-now {
+    background: rgba(85, 166, 132, 0.22);
+    border-color: var(--safe);
+    color: var(--safe-text);
+  }
+  .ps-delay-btn.active-late {
+    background: var(--risk-bg);
+    border-color: var(--risk);
+    color: var(--risk-text);
+  }
+  .ps-compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .ps-box {
+    background: var(--input-bg);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 9px 10px;
+    text-align: left;
+  }
+  .ps-box-lbl {
+    font-size: 10.5px;
+    color: var(--muted);
+    margin-bottom: 3px;
+    line-height: 1.35;
+  }
+  .ps-box-val {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--safe-text);
+  }
+  .ps-box.warn .ps-box-val { color: var(--risk-text); }
+  .ps-box-meta {
+    font-size: 10.5px;
+    color: var(--muted);
+    margin-top: 3px;
+    line-height: 1.35;
+  }
+
+  /* Reflection 5 Questions */
+  .reflect-wrap { padding: 16px; }
+  .q-item {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  .q-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .q-text {
+    font-size: 13.5px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--ink);
+  }
+  .q-sub {
+    font-size: 11.5px;
+    color: var(--future);
+    font-weight: 600;
+    margin-left: 4px;
+  }
+  .pill-row {
+    display: flex;
+    gap: 7px;
+  }
+  .q-pill {
+    flex: 1;
+    border: 1px solid var(--line);
+    background: var(--input-bg);
+    color: var(--muted);
+    padding: 7px 6px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.15s;
+  }
+  .q-pill.active-good {
+    background: var(--safe-bg);
+    border-color: var(--safe);
+    color: var(--safe-text);
+  }
+  .q-pill.active-mid {
+    background: var(--future-bg);
+    border-color: var(--future);
+    color: var(--future);
+  }
+  .q-pill.active-bad {
+    background: var(--risk-bg);
+    border-color: var(--risk);
+    color: var(--risk-text);
+  }
+
+  /* Summary Card */
+  .sum-hero {
+    background: #214234;
+    padding: 18px 18px 20px;
+    text-align: left;
+    border-bottom: 1.5px solid #C8A25A;
+  }
+  .sum-advisor-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid rgba(214, 171, 94, 0.25);
+  }
+  .sum-adv-name {
+    font-size: 12.5px;
+    font-weight: 800;
+    color: var(--hero-gold);
+    letter-spacing: 0.03em;
+  }
+  .sum-adv-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .sum-adv-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(214, 171, 94, 0.38);
+    color: var(--hero-ink);
+    transition: background 0.15s;
+  }
+  .sum-adv-chip:hover { background: rgba(255, 255, 255, 0.16); }
+  .sum-adv-chip.wa {
+    background: rgba(214, 171, 94, 0.22);
+    border-color: var(--hero-gold);
+    color: var(--hero-gold);
+  }
+  .score-ring {
+    font-family: 'Georgia', serif;
+    font-size: 46px;
+    font-weight: 900;
+    color: var(--hero-gold);
+    line-height: 1.05;
+  }
+  .score-ring span { font-size: 17px; color: #C2B8AC; font-weight: 600; }
+  .score-title {
+    font-size: 16px;
+    font-weight: 800;
+    margin-top: 6px;
+    color: var(--hero-ink);
+  }
+  .score-desc {
+    font-size: 12.5px;
+    color: #D2CBBF;
+    margin-top: 4px;
+  }
+  body.theme-light .sum-hero {
+    border-bottom: 1px solid #D3E0D8;
+  }
+  body.theme-light .sum-advisor-bar {
+    border-bottom-color: rgba(35, 115, 84, 0.2);
+  }
+  body.theme-light .sum-adv-name {
+    color: #1B5E44;
+  }
+  body.theme-light .sum-adv-chip {
+    background: #FFFFFF;
+    border-color: #C8D6CE;
+    color: #1E2E27;
+  }
+  body.theme-light .sum-adv-chip.wa {
+    background: #2E7D5E;
+    border-color: #2E7D5E;
+    color: #FFFFFF;
+  }
+  body.theme-light .score-ring span {
+    color: #617369;
+  }
+  body.theme-light .score-desc {
+    color: #4D6056;
+  }
+  body.theme-light #scoreNum {
+    color: #9E6917 !important;
+  }
+  body.theme-light .sum-hero > div:nth-child(2) {
+    color: #4D6056 !important;
+  }
+  .sum-body { padding: 14px 16px 18px; }
+  .alert-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .a-chip {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: var(--risk-bg);
+    color: var(--risk-text);
+    border: 1px solid var(--risk);
+  }
+  .a-chip.ok {
+    background: var(--safe-bg);
+    color: var(--safe-text);
+    border-color: rgba(76, 195, 161, 0.35);
+  }
+  .ash-note {
+    background: var(--safe-bg);
+    border-left: 3.5px solid var(--safe);
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-size: 13px;
+    color: var(--ink);
+    margin-bottom: 14px;
+  }
+  .ash-note strong { color: var(--safe-text); }
+
+  .dl-btn {
+    width: 100%;
+    border: 1.5px solid #C8A25A;
+    border-radius: 8px;
+    padding: 13px 16px;
+    background: #234F3D;
+    color: #F7F2EB;
+    font-size: 14.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    transition: transform 0.12s, opacity 0.15s;
+  }
+  body.theme-light .dl-btn {
+    background: #245944;
+    border-color: #C5A059;
+    color: #FFFFFF;
+  }
+  .dl-btn:active { transform: scale(0.98); }
+
+  .score-guide {
+    margin-top: 16px;
+    background: var(--input-bg);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 13px 14px;
+  }
+  .sg-head {
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--future);
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .sg-sub {
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .sg-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+  .sg-table th, .sg-table td {
+    padding: 6px 6px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    vertical-align: top;
+  }
+  .sg-table th {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .sg-table tr.active-tier {
+    background: rgba(227, 182, 91, 0.14);
+  }
+  .sg-table tr.active-tier td {
+    color: var(--future-text);
+    font-weight: 700;
+  }
+  body.theme-light .sg-table tr.active-tier {
+    background: #F4EFE1;
+  }
+  body.theme-light .sg-table th {
+    color: #424C46;
+  }
+  body.theme-light .sg-table th, body.theme-light .sg-table td {
+    border-bottom-color: rgba(30, 37, 33, 0.1);
+  }
+  body.theme-light .sg-table tr#tierA .tier-badge {
+    border: 1px solid rgba(20, 83, 60, 0.25);
+  }
+  body.theme-light .sg-table tr#tierB .tier-badge {
+    border: 1px solid rgba(138, 84, 14, 0.25);
+  }
+  body.theme-light .sg-table tr#tierC .tier-badge {
+    border: 1px solid rgba(66, 108, 156, 0.25);
+  }
+  body.theme-light .sg-table tr#tierD .tier-badge {
+    border: 1px solid rgba(184, 74, 50, 0.25);
+  }
+  .tier-badge {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .sg-rule {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.5;
+    padding-top: 6px;
+    border-top: 1px dashed rgba(255, 255, 255, 0.08);
+  }
+  .preview-box {
+    margin-top: 14px;
+    display: none;
+    text-align: left;
+  }
+  .preview-box.show { display: block; }
+  .preview-box img {
+    max-width: 100%;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  }
+  .preview-hint {
+    font-size: 12px;
+    color: var(--future);
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+
+  /* Brand Footer — Parisian Haute Couture Velvet Box: Deep Bottle Green (Wood) x Terracotta Rouge (Fire) x Antique Gold */
+  .brand-cta {
+    background: #1E362C;
+    border: 1px solid #C8A25A;
+    border-radius: 14px;
+    padding: 24px 20px 22px;
+    text-align: left;
+    margin: 0 0 16px;
+  }
+  .brand-tag {
+    font-size: 11.5px;
+    color: #DFBE7A;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    margin-bottom: 8px;
+  }
+  .brand-quote {
+    font-family: 'Georgia', 'Songti TC', serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.45;
+    color: #FAF7F2;
+    margin: 0 0 8px;
+    letter-spacing: 0.03em;
+  }
+  .cta-reassure {
+    font-size: 12px;
+    color: #A6BCB1;
+    margin-bottom: 18px;
+    letter-spacing: 0.02em;
+  }
+  .cta-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .wa-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 8px;
+    background: #C85A4A;
+    color: #FFFFFF;
+    font-size: 14.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    border: 1px solid #C85A4A;
+    transition: opacity 0.15s ease;
+  }
+  .wa-btn:hover { opacity: 0.92; }
+  .ig-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background: transparent;
+    border: 1px solid #C8A25A;
+    color: #FAF7F2;
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    transition: background 0.15s ease;
+  }
+  .ig-btn:hover { background: rgba(200, 162, 90, 0.12); }
+
+  /* Light Mode Chanel/Dior Ivory & Soft Champagne Gold Restraint */
+  /* Light Mode Top Pine-Green Echo + Airy Translucent Headers */
+  body.theme-light .badge-pill {
+    background: rgba(26, 77, 59, 0.07);
+    border: 1px solid rgba(26, 77, 59, 0.32);
+    color: #1A4D3B;
+  }
+  body.theme-light h1 .hl {
+    color: #1A4D3B;
+    border-bottom: 2px solid #C5A059;
+  }
+  body.theme-light .curr-btn.active {
+    background: #1A4D3B;
+    color: #FFFFFF;
+  }
+  body.theme-light .card-head.base { background: rgba(26, 77, 59, 0.11); }
+  body.theme-light .card-head.base .eyebrow-en { color: #1A4D3B; }
+  body.theme-light .card-head.profile { background: #E7EFEA; }
+  body.theme-light .card-head.profile .eyebrow-en { color: #1A4D3B; }
+  body.theme-light .card-head.need { background: rgba(74, 104, 138, 0.16); }
+  body.theme-light .card-head.want { background: rgba(168, 93, 110, 0.15); }
+  body.theme-light .card-head.future { background: rgba(163, 123, 54, 0.17); }
+  body.theme-light .card-head .icon-box { background: rgba(35, 32, 29, 0.05); }
+  body.theme-light .sum-hero {
+    background: #F8F0D8;
+    border-top: 2.5px solid #8C2D3F;
+    border-bottom: 1.5px solid #5B3D5C;
+  }
+  body.theme-light #scoreNum {
+    color: #9A722C !important;
+  }
+  body.theme-light .brand-cta {
+    background: #EFE7D8;
+    border: 1px solid #C5A059;
+    border-top: 2.5px solid #5B3D5C;
+    box-shadow: none;
+  }
+  body.theme-light .brand-tag {
+    color: #8C2D3F;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(91, 61, 92, 0.22);
+    margin-bottom: 10px;
+  }
+  body.theme-light .brand-quote {
+    color: #1E2421;
+  }
+  body.theme-light .cta-reassure {
+    color: #5E6662;
+  }
+  body.theme-light .wa-btn {
+    background: #2E7D5E;
+    border-color: #2E7D5E;
+    color: #FFFFFF;
+  }
+  body.theme-light .ig-btn {
+    background: #FAF7F2;
+    border: 1px solid #1A4D3B;
+    color: #1A4D3B;
+  }
+  body.theme-light .ig-btn:hover {
+    background: #FFFFFF;
+  }
+  .disclaimer {
+    text-align: left;
+    font-size: 11px;
+    color: #777185;
+    line-height: 1.5;
+  }
+
+  /* Sticky Bottom Bar */
+  .sticky {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--sticky-bg);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid var(--line);
+    z-index: 50;
+  }
+  .sticky-inner {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 10px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .st-col { flex: 1; text-align: center; }
+  .st-col.center { text-align: center; }
+  .st-col.right { text-align: center; }
+  .st-lbl { font-size: 10.5px; color: var(--muted); }
+  .st-val { font-size: 15px; font-weight: 800; color: var(--ink); }
+
+  /* Toast */
+  .toast {
+    display: none !important;
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-80px);
+    background: #2A2521;
+    color: var(--future);
+    border: 1px solid var(--future);
+    padding: 9px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    z-index: 100;
+    transition: transform 0.25s ease;
+    white-space: nowrap;
+  }
+  .toast.show { transform: translateX(-50%) translateY(0); }
+  .recalc-bar {
+    margin: 4px 0 18px;
+  }
+  .recalc-btn {
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    letter-spacing: 0.05em;
+    padding: 13px 16px;
+    background: var(--wood-grad);
+    color: #F4F1EA;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid rgba(162, 224, 196, 0.35);
+    box-shadow: 0 6px 20px rgba(56, 138, 106, 0.32);
+    transition: transform 0.12s ease, filter 0.15s ease;
+  }
+  .recalc-btn:active { transform: scale(0.98); }
+  .recalc-btn:hover { filter: brightness(1.05); }
+  @keyframes scorePulse {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.12); }
+    100% { transform: scale(1); }
+  }
+  .score-pulse {
+    display: inline-block;
+    animation: scorePulse 0.45s ease;
+  }
+
+  /* 2026/27 HK MPF & Salaries Tax Auto-Estimator */
+  .tax-auto-panel {
+    margin-top: 12px;
+    background: #F6F1E6;
+    border: 1px solid #DDD1C1;
+    border-radius: 12px;
+    padding: 11px 13px;
+    text-align: left;
+  }
+  .tax-auto-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .tax-auto-title {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #1A4D3B;
+    letter-spacing: 0.02em;
+  }
+  .tax-reset-btn {
+    border: 1px solid #C5A059;
+    background: #FFFFFF;
+    color: #6B5847;
+    font-size: 10.5px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: none;
+  }
+  .tax-reset-btn.show { display: inline-block; }
+  .tax-kpi-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 9px;
+  }
+  .tax-kpi {
+    background: #FFFFFF;
+    border: 1px solid #E5DACB;
+    border-radius: 8px;
+    padding: 7px 8px;
+  }
+  .tax-kpi-lbl {
+    font-size: 10px;
+    color: #6B5847;
+    margin-bottom: 2px;
+  }
+  .tax-kpi-val {
+    font-size: 13.5px;
+    font-weight: 800;
+    color: #1B1917;
+    white-space: nowrap;
+  }
+  .tax-kpi-val.hit {
+    color: #8C2D3F;
+  }
+  .tax-bars {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 4px;
+    margin-bottom: 6px;
+  }
+  .tax-seg {
+    height: 18px;
+    border-radius: 4px;
+    background: #E8DFD2;
+    color: #7A6B5D;
+    font-size: 9.5px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    transition: background 0.18s ease, color 0.18s ease;
+  }
+  .tax-seg.passed {
+    background: #D6C39E;
+    color: #3E3326;
+  }
+  .tax-seg.current {
+    background: #8C2D3F;
+    color: #FFFFFF;
+    border-color: #5B3D5C;
+  }
+  .tax-seg.exempt.current {
+    background: #1A4D3B;
+    color: #FFFFFF;
+    border-color: #1A4D3B;
+  }
+  .tax-auto-note {
+    font-size: 10.5px;
+    color: #6B5847;
+    line-height: 1.45;
+  }
+
+</style>
+</head>
+<body class="theme-light">
+
+<div id="toast" class="toast">已更新</div>
+
+<div class="wrap">
+  <!-- HEADER -->
+  <header class="header">
+    <div class="badge-pill">浪漫的小漫🌹Ashley｜認可信託策劃師｜財務策劃師</div>
+    <h1>一條線，睇清你嘅<span class="hl">人生底氣</span></h1>
+    <div class="tools">
+      <div class="tools-grp">
+        <button type="button" id="btnExample" class="btn btn-gold">✨ 示範例子</button>
+        <button type="button" id="btnClear" class="btn btn-ghost">↺ 清空</button>
+        <button type="button" id="btnRecalcTop" class="btn btn-gold">↵ 重算分數</button>
+      </div>
+      <div class="tools-grp">
+        <div class="curr-switch" role="group" aria-label="幣種切換">
+          <button type="button" id="btnHKD" class="curr-btn active">HKD</button>
+          <button type="button" id="btnUSD" class="curr-btn">USD</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- BASE PROFILE & INCOME CARD -->
+  <section class="card">
+    <div class="card-head profile">
+      <div class="head-left">
+        <div class="icon-box">👤</div>
+        <div>
+          <div class="eyebrow-en">01 · Profile &amp; Income</div><div class="head-title">基本起點與每月收入</div>
+          <div class="head-sub">設定年齡、人工、額外 Income 同現有儲蓄</div>
+        </div>
+      </div>
+      <div id="sumIncome" class="head-sum num" style="color: var(--safe);">HK$0</div>
+    </div>
+    <div class="card-body">
+      <div class="grid-2">
+        <div class="field-box">
+          <label for="pname">稱呼（出圖用）</label>
+          <div class="field-row">
+            <input id="pname" type="text" placeholder="例如 Alex" maxlength="16">
+          </div>
+        </div>
+        <div class="field-box">
+          <label for="page">現時歲數 → 目標退休</label>
+          <div class="field-row">
+            <input id="page" class="num" type="text" inputmode="numeric" value="35" style="width:42px; text-align:center;">
+            <span style="color:var(--muted); font-size:12px;">歲 →</span>
+            <input id="pretire" class="num" type="text" inputmode="numeric" value="65" style="width:42px; text-align:center; color:var(--future);">
+            <span style="color:var(--muted); font-size:12px;">歲</span>
+          </div>
+        </div>
+        <div class="field-box">
+          <label for="salary">每月人工（主動收入）</label>
+          <div class="field-row">
+            <span class="field-prefix curr-sym">HK$</span>
+            <input id="salary" class="num money-input" type="text" inputmode="numeric" placeholder="0">
+          </div>
+        </div>
+        <div class="field-box">
+          <label for="otherIncome">其他 Income（租金／花紅）</label>
+          <div class="field-row">
+            <span class="field-prefix curr-sym" style="color:var(--safe);">HK$</span>
+            <input id="otherIncome" class="num money-input" type="text" inputmode="numeric" placeholder="0">
+          </div>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:10px;">
+        <div class="field-box">
+          <label for="currentSavings">現有流動儲蓄／底倉</label>
+          <div class="field-row">
+            <span class="field-prefix curr-sym">HK$</span>
+            <input id="currentSavings" class="num money-input" type="text" inputmode="numeric" placeholder="0">
+          </div>
+        </div>
+        <div class="field-box">
+          <label for="annualTax">🧾 每年交幾多稅（自動估算／可改）</label>
+          <div class="field-row">
+            <span class="field-prefix curr-sym" style="color:var(--want);">HK$</span>
+            <input id="annualTax" class="num money-input" type="text" inputmode="numeric" placeholder="0">
+          </div>
+        </div>
+      </div>
+
+      <!-- AUTO HK MPF & 2026/27 SALARIES TAX ESTIMATE -->
+      <div class="tax-auto-panel" id="taxAutoPanel">
+        <div class="tax-auto-head">
+          <div class="tax-auto-title">🧮 香港 MPF 及薪俸稅階自動估算（2026/27）</div>
+          <button type="button" id="btnTaxReset" class="tax-reset-btn">↺ 跟回估算</button>
+        </div>
+        <div class="tax-kpi-row">
+          <div class="tax-kpi">
+            <div class="tax-kpi-lbl">每月 MPF（僱員）</div>
+            <div id="estMpfVal" class="tax-kpi-val num">HK$0</div>
+          </div>
+          <div class="tax-kpi">
+            <div class="tax-kpi-lbl">估算年交稅</div>
+            <div id="estTaxVal" class="tax-kpi-val num">HK$0</div>
+          </div>
+          <div class="tax-kpi">
+            <div class="tax-kpi-lbl">Hit 邊條稅階 Bar</div>
+            <div id="estTaxBar" class="tax-kpi-val num hit">免稅</div>
+          </div>
+        </div>
+        <div class="tax-bars" id="taxBarsTrack" aria-label="香港薪俸稅累進稅階">
+          <div class="tax-seg exempt current" data-band="0">免稅</div>
+          <div class="tax-seg" data-band="2">2%</div>
+          <div class="tax-seg" data-band="6">6%</div>
+          <div class="tax-seg" data-band="10">10%</div>
+          <div class="tax-seg" data-band="14">14%</div>
+          <div class="tax-seg" data-band="17">17%</div>
+        </div>
+        <div id="estTaxNote" class="tax-auto-note">入每月人工即自動計 MPF（上限 HK$1,500／月）及單身基本免稅額 HK$145,000 後嘅預估稅階；如有扣稅項目可直接改寫上方稅額。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PART 1: NEED -->
+  <section class="card" data-part="need">
+    <div class="card-head need">
+      <div class="head-left">
+        <div class="icon-box">🛡️</div>
+        <div>
+          <div class="eyebrow-en">Part I · Monthly Essential</div><div class="head-title">Part 1｜必需開支（每月）</div>
+          <div class="head-sub">生活底線＋健康保障，打風都唔甩</div>
+        </div>
+      </div>
+      <div id="sumNeed" class="head-sum num">HK$0</div>
+    </div>
+    <div class="card-body">
+      <div id="listNeed"></div>
+      <button type="button" class="add-btn" data-add="need">＋ 再加必需項目</button>
+    </div>
+  </section>
+
+  <!-- PART 2: WANT -->
+  <section class="card" data-part="want">
+    <div class="card-head want">
+      <div class="head-left">
+        <div class="icon-box">✨</div>
+        <div>
+          <div class="eyebrow-en">Part II · Monthly Lifestyle</div><div class="head-title">Part 2｜生活享受（每月）</div>
+          <div class="head-sub">旅行、扮靚、社交，氹自己開心</div>
+        </div>
+      </div>
+      <div id="sumWant" class="head-sum num">HK$0</div>
+    </div>
+    <div class="card-body">
+      <div id="listWant"></div>
+      <button type="button" class="add-btn" data-add="want">＋ 再加享受項目</button>
+    </div>
+  </section>
+
+  <!-- PART 3: FUTURE -->
+  <section class="card" data-part="future">
+    <div class="card-head future">
+      <div class="head-left">
+        <div class="icon-box">🌱</div>
+        <div>
+          <div class="eyebrow-en">Part III · Monthly Future</div><div class="head-title">Part 3｜Future 將來（每月）</div>
+          <div class="head-sub">退休儲備、投資複利、自我增值</div>
+        </div>
+      </div>
+      <div id="sumFuture" class="head-sum num">HK$0</div>
+    </div>
+    <div class="card-body">
+      <div id="listFuture"></div>
+      <button type="button" class="add-btn" data-add="future">＋ 再加將來項目</button>
+    </div>
+  </section>
+
+  <!-- ENTER / REFRESH ALL & GENERATE NEW SCORE -->
+  <div class="recalc-bar">
+    <button type="button" id="btnRecalcMain" class="recalc-btn">↵ 確認數字・即時重算最新底氣分數</button>
+  </div>
+
+  <!-- VISUAL 1: MONTHLY DONUT -->
+  <section class="card">
+    <div class="result-box">
+      <div class="sec-title-row">
+        <div class="sec-title">📊 每月現金流比例</div>
+        <div id="saveRateTag" class="sec-badge safe">儲蓄率 0%</div>
+      </div>
+      <div class="big-kpi-row">
+        <div class="kpi-tile">
+          <div class="k-lbl">每月總轉出</div>
+          <div id="kpiOut" class="k-val num">HK$0</div>
+        </div>
+        <div id="kpiSurplusTile" class="kpi-tile good">
+          <div class="k-lbl">每月淨儲蓄（含 Future）</div>
+          <div id="kpiSurplus" class="k-val num">HK$0</div>
+        </div>
+      </div>
+      <div class="donut-wrap">
+        <div class="donut-svg-box">
+          <svg viewBox="0 0 120 120" width="128" height="128">
+            <circle cx="60" cy="60" r="46" fill="none" stroke="var(--donut-track)" stroke-width="16"></circle>
+            <circle id="arcNeed" cx="60" cy="60" r="46" fill="none" stroke="var(--need)" stroke-width="16" stroke-dasharray="0 289.03" stroke-dashoffset="0" transform="rotate(-90 60 60)" style="transition: stroke-dasharray .35s, stroke-dashoffset .35s;"></circle>
+            <circle id="arcWant" cx="60" cy="60" r="46" fill="none" stroke="var(--want)" stroke-width="16" stroke-dasharray="0 289.03" stroke-dashoffset="0" transform="rotate(-90 60 60)" style="transition: stroke-dasharray .35s, stroke-dashoffset .35s;"></circle>
+            <circle id="arcFuture" cx="60" cy="60" r="46" fill="none" stroke="var(--future)" stroke-width="16" stroke-dasharray="0 289.03" stroke-dashoffset="0" transform="rotate(-90 60 60)" style="transition: stroke-dasharray .35s, stroke-dashoffset .35s;"></circle>
+          </svg>
+          <div class="donut-center">
+            <div class="dc-top">Future 佔比</div>
+            <div id="donutCenterVal" class="dc-val num">0%</div>
+          </div>
+        </div>
+        <div class="legend">
+          <div class="leg-row">
+            <div class="leg-left"><span class="dot" style="background:var(--need);"></span>必需開支</div>
+            <div class="leg-right">
+              <div id="legNeedAmt" class="leg-amt num">HK$0</div>
+              <div id="legNeedPct" class="leg-pct num">0%</div>
+            </div>
+          </div>
+          <div class="leg-row">
+            <div class="leg-left"><span class="dot" style="background:var(--want);"></span>生活享受</div>
+            <div class="leg-right">
+              <div id="legWantAmt" class="leg-amt num">HK$0</div>
+              <div id="legWantPct" class="leg-pct num">0%</div>
+            </div>
+          </div>
+          <div class="leg-row">
+            <div class="leg-left"><span class="dot" style="background:var(--future);"></span>Future 將來</div>
+            <div class="leg-right">
+              <div id="legFutureAmt" class="leg-amt num">HK$0</div>
+              <div id="legFuturePct" class="leg-pct num">0%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISUAL 2: INTERACTIVE LIFE TIMELINE -->
+  <section class="card">
+    <div class="lifeline-card">
+      <div class="sec-title-row">
+        <div class="sec-title">📈 人生生命線・儲蓄夠使到幾歲？</div>
+        <div id="depleteBadge" class="sec-badge">輸入數字即計夠使幾耐</div>
+      </div>
+
+      <div class="lifeline-kpis">
+        <div class="lk-box">
+          <div id="lblRetireAge" class="lbl">65 歲累積</div>
+          <div id="valAtRetire" class="val num" style="color:var(--ink);">HK$0</div>
+        </div>
+        <div class="lk-box">
+          <div class="lbl">儲蓄夠使到</div>
+          <div id="valDepleteAge" class="val num" style="color:var(--risk);">—</div>
+        </div>
+        <div class="lk-box">
+          <div class="lbl">財庫傳承（100歲）</div>
+          <div id="valLegacy" class="val num" style="color:var(--safe);">HK$0</div>
+        </div>
+      </div>
+
+      <div class="chart-legend">
+        <span><i class="leg-line" style="background:var(--risk);"></i>暖橙線：照現況儲錢（戶口餘額）</span>
+        <span><i class="leg-line" style="background:var(--safe);"></i>綠線：有規劃滾存（增值後餘額）</span>
+      </div>
+
+      <div class="chart-frame">
+        <svg id="lifelineSvg" viewBox="0 0 500 248" role="img" aria-label="人生儲蓄餘額曲線圖"></svg>
+      </div>
+
+      <div class="slider-panel">
+        <div class="slider-head">
+          <span class="slider-age-tag">👇 睇緊 <span id="inspectAgeTxt" class="num">65</span> 歲嘅狀況</span>
+          <span id="inspectStage" class="stage-pill retire">🏖️ 退休食老本期</span>
+        </div>
+        <div class="inspect-grid">
+          <div class="ig-box">
+            <div class="ig-lbl">當時每月使費</div>
+            <div id="inspectSpend" class="ig-val num">HK$0</div>
+          </div>
+          <div class="ig-box">
+            <div class="ig-lbl">照現況・戶口剩餘</div>
+            <div id="inspectCur" class="ig-val num" style="color:var(--risk);">HK$0</div>
+          </div>
+          <div id="inspectPlanWrap" class="ig-box">
+            <div class="ig-lbl">有規劃・戶口剩餘</div>
+            <div id="inspectPlan" class="ig-val num" style="color:var(--safe);">HK$0</div>
+          </div>
+        </div>
+        <input id="ageSlider" type="range" min="35" max="100" value="65" aria-label="拖拉查看不同歲數">
+        <div id="jumpRow" class="jump-row">
+          <button type="button" class="jump-btn" data-jump="start">現在</button>
+          <button type="button" class="jump-btn" data-jump="retire">退休線</button>
+          <button type="button" class="jump-btn" data-jump="deplete">用完錢</button>
+          <button type="button" class="jump-btn" data-jump="85">85歲高齡</button>
+          <button type="button" class="jump-btn" data-jump="100">100歲</button>
+        </div>
+      </div>
+
+      <div class="toggle-grid">
+        <button type="button" id="togMed" class="tog-btn on-risk"><span>🏥 高齡醫療開支</span><span>ON</span></button>
+        <button type="button" id="togInf" class="tog-btn on-risk"><span>📈 通脹 3%</span><span>ON</span></button>
+        <button type="button" id="togEarly" class="tog-btn"><span>⏳ 提早 5 年退休</span><span>OFF</span></button>
+        <button type="button" id="togPlan" class="tog-btn on-safe"><span>✨ 規劃線對比</span><span>ON</span></button>
+      </div>
+
+      <!-- MONTHLY PLAN & DELAY COST SIMULATOR -->
+      <div class="plan-sim" id="planSimBox">
+        <div class="ps-head">
+          <div class="ps-title">⏳ 今日儲 vs 遲啲儲</div>
+          <div class="ps-sub">實時拉動上方綠線</div>
+        </div>
+        <div class="ps-input-row">
+          <div class="ps-money">
+            <span class="curr-sym">HK$</span>
+            <input id="planAddInput" class="num" type="text" inputmode="numeric" value="2,000" aria-label="每月規劃額外儲蓄">
+          </div>
+          <div class="ps-chips" id="planAddChips">
+            <button type="button" class="ps-chip" data-add="0">+$0</button>
+            <button type="button" class="ps-chip active" data-add="2000">+$2,000</button>
+            <button type="button" class="ps-chip" data-add="5000">+$5,000</button>
+            <button type="button" class="ps-chip" data-add="10000">+$1萬</button>
+          </div>
+        </div>
+        <div class="ps-delay-row" id="delayRow">
+          <button type="button" class="ps-delay-btn active-now" data-delay="0">今日開始（0年）</button>
+          <button type="button" class="ps-delay-btn" data-delay="5">遲 5 年先儲</button>
+          <button type="button" class="ps-delay-btn" data-delay="10">遲 10 年先儲</button>
+        </div>
+        <div class="ps-compare">
+          <div class="ps-box">
+            <div id="psNowLbl" class="ps-box-lbl">今日起月儲 HK$2,000・65歲滾出</div>
+            <div id="psNowVal" class="ps-box-val num">HK$0</div>
+            <div id="psNowMeta" class="ps-box-meta">總本金 HK$0・複利 0倍</div>
+          </div>
+          <div class="ps-box warn">
+            <div id="psLateLbl" class="ps-box-lbl">遲 5 年先儲・要追返同一筆錢</div>
+            <div id="psLateVal" class="ps-box-val num">每月需 HK$0</div>
+            <div id="psLateMeta" class="ps-box-meta">每月多供 HK$0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REFLECTION 5 QUESTIONS -->
+  <section class="card">
+    <div class="card-head base">
+      <div class="head-left">
+        <div class="icon-box">🧭</div>
+        <div>
+          <div class="eyebrow-en">05 · Assessment</div><div class="head-title">5 題底氣快測</div>
+          <div class="head-sub">系統會按上面數字自動預填，可隨時點改</div>
+        </div>
+      </div>
+    </div>
+    <div id="reflectList" class="reflect-wrap"></div>
+  </section>
+
+  <!-- SUMMARY & EXPORT -->
+  <section id="summaryCard" class="card">
+    <div class="sum-hero">
+      <div class="sum-advisor-bar">
+        <div class="sum-adv-name">浪漫的小漫🌹Ashley｜認可信託策劃師｜財務策劃師</div>
+        <div class="sum-adv-links">
+          <a id="waLinkTop" class="sum-adv-chip wa" href="https://wa.me/85291843931" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
+          <a id="igLinkTop" class="sum-adv-chip" href="https://ig.me/m/klassy.ash" target="_blank" rel="noopener noreferrer">📸 IG DM</a>
+        </div>
+      </div>
+      <div style="font-size:12px; color:#D2CBBF; margin-bottom:4px;"><span id="sumName">你</span>嘅人生底氣指數</div>
+      <div class="score-ring num"><span id="scoreNum" style="font-size:46px; color:#F8E2B0;">0</span><span> / 100</span></div>
+      <div id="scoreTitle" class="score-title">入幾個數，即刻睇清現況</div>
+      <div id="scoreDesc" class="score-desc">睇清楚問題，先決定下一步</div>
+    </div>
+    <div class="sum-body">
+      <div id="alertChips" class="alert-chips"></div>
+      <div id="ashNote" class="ash-note">
+        <strong>Ashley 依漫短評：</strong>先睇清每月流向同 65 歲後戶口夠使幾耐，再決定邊條線需要加固。
+      </div>
+      <div class="cta-micro-cue" style="font-size:12px; color:#6B5847; border-left:2.5px solid #8C2D3F; padding:4px 0 4px 10px; margin:2px 0 12px; line-height:1.5;">唔知邊條線最值得先補強？直接將報告傳俾我，幫你免費圈出最關鍵 <strong>1 個缺口</strong>。</div>
+      <button type="button" id="btnDownload" class="dl-btn">📲 下載分析報告</button>
+      <div id="previewBox" class="preview-box">
+        <div class="preview-hint">已生成！手機／iPad 可長按圖片儲存或直接 WhatsApp 傳給客戶</div>
+        <img id="previewImg" alt="人生生命線 Summary 預覽圖">
+      </div>
+
+      <!-- SCORE EXPLANATION & GRADING TABLE -->
+      <div class="score-guide">
+        <div class="sg-head">
+          <span>📊 五大維度健康掃描</span>
+          <span class="sg-sub">每項最高 20 分｜總分 100</span>
+        </div>
+        <table class="sg-table" aria-label="五大維度健康掃描">
+          <thead>
+            <tr>
+              <th style="width:44%;">財務維度</th>
+              <th style="width:36%;">目前狀態</th>
+              <th style="width:20%; text-align:right;">指數</th>
+            </tr>
+          </thead>
+          <tbody id="scoreBreakdownBody"></tbody>
+        </table>
+
+        <div class="sg-head" style="margin-top:12px;">
+          <span>🧭 財務底氣階段定位</span>
+          <span class="sg-sub">目前所處階段已亮起</span>
+        </div>
+        <table class="sg-table" aria-label="財務底氣階段定位">
+          <thead>
+            <tr>
+              <th style="width:24%;">指數區間</th>
+              <th style="width:24%;">財務階段</th>
+              <th style="width:52%;">建議下一步</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="tierA">
+              <td class="num">85 – 100</td>
+              <td><span class="tier-badge" style="background:var(--safe-bg); color:var(--safe-text);">從容進階期</span></td>
+              <td>結構紮實，重心可放在資產增值、稅務優化與傳承安排。</td>
+            </tr>
+            <tr id="tierB">
+              <td class="num">60 – 84</td>
+              <td><span class="tier-badge" style="background:var(--future-bg); color:var(--future-text);">穩步升級期</span></td>
+              <td>方向正確，補齊醫療預算或長線複利配置，退休會更輕鬆。</td>
+            </tr>
+            <tr id="tierC">
+              <td class="num">40 – 59</td>
+              <td><span class="tier-badge" style="background:var(--need-bg); color:var(--need);">結構調整期</span></td>
+              <td>較依賴主動收入，建議先建立固定儲蓄比例與風險防護網。</td>
+            </tr>
+            <tr id="tierD">
+              <td class="num">0 – 39</td>
+              <td><span class="tier-badge" style="background:var(--risk-bg); color:var(--risk-text);">起步重整期</span></td>
+              <td>先梳理每月現金流與基本保障，踏出第一步已經贏咗一半。</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="sg-rule">
+          ※ <strong>計算說明：</strong>五大維度每項最高 <strong>20 分</strong>（總分 100），當中「儲錢方法」同「退休準備」會隨你嘅<strong>每月儲蓄力 %</strong>同<strong>儲蓄夠使歲數</strong>實時跳動。若保障 $0、入不敷支或未覆蓋至 100 歲，總分會先封頂於 <strong>86 分</strong>。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND FOOTER -->
+  <div class="brand-cta">
+    <div class="brand-tag">浪漫的小漫🌹Ashley｜認可信託策劃師｜財務策劃師</div>
+    <div class="brand-quote" style="margin-bottom:14px;">🌹 先把問題聊清楚，再決定下一步｜人・錢・生意・傳承</div>
+    <div class="cta-reassure">✨ 純粹一齊對一對數・零推銷壓力，隨時按自己節奏決定</div>
+    <div class="cta-actions">
+      <a id="waLink" class="wa-btn" href="https://wa.me/85291843931" target="_blank" rel="noopener noreferrer">💬 WhatsApp 傳送完整報告</a>
+      <a id="igLink" class="ig-btn" href="https://ig.me/m/klassy.ash" target="_blank" rel="noopener noreferrer">📸 IG DM 傳送完整報告</a>
+    </div>
+  </div>
+  <div class="disclaimer">
+    本工具純作個人財務結構與生命線概念演示，所有運算均於裝置本地完成，不收集或上傳任何個人資料；規劃線為長期複利示意模型，不代表任何特定產品回報保證。
+  </div>
+</div>
+
+<!-- STICKY BOTTOM BAR -->
+<div class="sticky">
+  <div class="sticky-inner">
+    <div class="st-col">
+      <div class="st-lbl">每月總開支</div>
+      <div id="stOut" class="st-val num">HK$0</div>
+    </div>
+    <div class="st-col center">
+      <div class="st-lbl">每月淨儲蓄</div>
+      <div id="stSave" class="st-val num" style="color:var(--safe);">HK$0</div>
+    </div>
+    <div class="st-col right">
+      <div class="st-lbl">儲蓄夠使到</div>
+      <div id="stAge" class="st-val num" style="color:var(--future);">—</div>
+    </div>
+  </div>
+</div>
+
+<canvas id="exportCanvas" width="1080" height="1920" style="display:none;"></canvas>
+
+<script>
+(function() {
+  const FX = 7.8;
+
+  const DEFAULT_ITEMS = {
+    need: [
+      { id: 'n_cloth', name: '👕 衣', hint: '日常衣著／上班服飾', val: 0 },
+      { id: 'n_food', name: '🍜 食', hint: '日常膳食', val: 0 },
+      { id: 'n_rent', name: '🏠 住', hint: '租金／供樓', val: 0 },
+      { id: 'n_trans', name: '🚇 行', hint: '交通費／搭車／養車', val: 0 },
+      { id: 'n_util', name: '💡 雜費', hint: '水電煤／管理費／日用品', val: 0 },
+      { id: 'n_phone', name: '📱 電話費', hint: '手機月費／家居上網', val: 0 },
+      { id: 'n_sub', name: '💻 工具／Membership', hint: 'AI、雲端、健身／各類會籍', val: 0 },
+      { id: 'n_ins', name: '🛡️ 保障', hint: '個人及家人醫療／危疾／人壽', val: 0, hasNote: true, note: '' }
+    ],
+    want: [
+      { id: 'w_travel', name: '✈️ 旅行預留', hint: '每月平均預留', val: 0 },
+      { id: 'w_beauty', name: '💅 扮靚／護膚', hint: '護膚品、剪髮、醫美、美容', val: 0 },
+      { id: 'w_fun', name: '☕ 社交／娛樂', hint: '朋友聚會、興趣', val: 0 }
+    ],
+    future: [
+      { id: 'f_save', name: '🐷 儲蓄／退休金', hint: '為 65 歲後儲起嘅底氣', val: 0 },
+      { id: 'f_inv', name: '📈 投資／被動資產', hint: '基金、股息、長線增值', val: 0 },
+      { id: 'f_learn', name: '📚 學習／增值', hint: '報堂、新技能、個人品牌', val: 0 }
+    ]
+  };
+
+  const QUESTIONS = [
+    { id: 'q1', short: '儲錢方法', text: '1. 你平時係點儲錢法？', opts: ['先儲後使', '使剩先儲', '月光／冇儲'] },
+    { id: 'q2', short: '有冇投資', text: '2. 你而家有冇做投資？', opts: ['有，定期長線', '有，隨緣買賣', '未有，擺銀行'] },
+    { id: 'q3', short: '投資表現', text: '3. 過去投資係賺錢定蝕錢？', opts: ['整體有賺', '打和／唔清楚', '蝕過／未開始'] },
+    { id: 'q4', short: '退休準備', text: '4. 退休現金流準備好未？', opts: ['已有規劃', '想加強', '未開始'], showYears: true },
+    { id: 'q5', short: '醫療保障', text: '5. 自己同家人保障齊唔齊？', opts: ['保障充足', '想檢視補強', '未有保障'] }
+  ];
+
+  const state = {
+    currency: 'HKD',
+    theme: 'light',
+    name: '',
+    age: 35,
+    retireAge: 65,
+    salary: 0,
+    otherIncome: 0,
+    currentSavings: 0,
+    annualTax: 0,
+    taxManual: false,
+    planMonthlyAdd: 2000,
+    delayYears: 0,
+    items: {
+      need: DEFAULT_ITEMS.need.map(x => ({ ...x })),
+      want: DEFAULT_ITEMS.want.map(x => ({ ...x })),
+      future: DEFAULT_ITEMS.future.map(x => ({ ...x }))
+    },
+    toggles: {
+      med: true,
+      inf: true,
+      early: false,
+      plan: true
+    },
+    inspectAge: 65,
+    answers: { q1: null, q2: null, q3: null, q4: null, q5: null },
+    manualAnswers: { q1: false, q2: false, q3: false, q4: false, q5: false }
+  };
+
+  let customCounter = 1;
+  let lastCalc = null;
+
+  function sym() {
+    return state.currency === 'HKD' ? 'HK$' : 'US$';
+  }
+
+  function parseNum(str) {
+    const clean = String(str || '').replace(/[^\d.]/g, '');
+    const n = parseFloat(clean);
+    return Number.isFinite(n) ? Math.max(0, Math.round(n)) : 0;
+  }
+
+  function fmt(val) {
+    const rounded = Math.round(val);
+    const txt = sym() + Math.abs(rounded).toLocaleString('en-US');
+    return rounded < 0 ? `(${txt})` : txt;
+  }
+
+  function formatWan(abs) {
+    if (abs >= 100000000) {
+      const yi = (abs / 100000000).toFixed(2).replace(/\.?0+$/, '');
+      return yi + '億';
+    }
+    if (abs >= 1000000) {
+      return Math.round(abs / 10000).toLocaleString('en-US') + '萬';
+    }
+    if (abs >= 10000) {
+      const wan = (abs / 10000).toFixed(1).replace(/\.0$/, '');
+      return wan + '萬';
+    }
+    return Math.round(abs).toLocaleString('en-US');
+  }
+
+  function fmtShort(val) {
+    const txt = sym() + formatWan(Math.abs(val));
+    return val <= -0.5 ? `(${txt})` : txt;
+  }
+
+  function fmtKM(val) {
+    const txt = formatWan(Math.abs(val));
+    return val <= -0.5 ? `(${txt})` : txt;
+  }
+
+  function showToast() {
+    /* Notifications disabled per user preference */
+  }
+
+  function renderPartList(partKey) {
+    const elId = partKey === 'need' ? 'listNeed' : partKey === 'want' ? 'listWant' : 'listFuture';
+    const box = document.getElementById(elId);
+    box.innerHTML = '';
+
+    state.items[partKey].forEach((item, idx) => {
+      const wrap = document.createElement('div');
+      wrap.className = 'item-row';
+      if (item.hasNote) wrap.style.flexWrap = 'wrap';
+
+      const left = document.createElement('div');
+      left.className = 'item-label';
+
+      if (item.custom) {
+        const nameInp = document.createElement('input');
+        nameInp.type = 'text';
+        nameInp.className = 'custom-name-input';
+        nameInp.placeholder = '自訂項目名稱';
+        nameInp.value = item.name;
+        nameInp.addEventListener('input', (e) => { item.name = e.target.value; });
+        left.appendChild(nameInp);
+      } else {
+        const nDiv = document.createElement('div');
+        nDiv.className = 'item-name';
+        nDiv.textContent = item.name;
+        const hDiv = document.createElement('div');
+        hDiv.className = 'item-hint';
+        hDiv.textContent = item.hint;
+        left.appendChild(nDiv);
+        left.appendChild(hDiv);
+      }
+
+      const right = document.createElement('div');
+      right.style.display = 'flex';
+      right.style.alignItems = 'center';
+      right.style.gap = '6px';
+
+      const mWrap = document.createElement('div');
+      mWrap.className = 'money-wrap';
+      const sSpan = document.createElement('span');
+      sSpan.className = 'curr-sym';
+      sSpan.textContent = sym();
+      const inp = document.createElement('input');
+      inp.type = 'text';
+      inp.inputMode = 'numeric';
+      inp.className = 'num';
+      inp.placeholder = '0';
+      inp.value = item.val > 0 ? item.val.toLocaleString('en-US') : '';
+      inp.addEventListener('input', (e) => {
+        item.val = parseNum(e.target.value);
+        recalcAll();
+      });
+      inp.addEventListener('blur', (e) => {
+        e.target.value = item.val > 0 ? item.val.toLocaleString('en-US') : '';
+      });
+
+      mWrap.appendChild(sSpan);
+      mWrap.appendChild(inp);
+      right.appendChild(mWrap);
+
+      if (item.custom) {
+        const del = document.createElement('button');
+        del.type = 'button';
+        del.className = 'del-btn';
+        del.textContent = '×';
+        del.addEventListener('click', () => {
+          state.items[partKey].splice(idx, 1);
+          renderPartList(partKey);
+          recalcAll();
+        });
+        right.appendChild(del);
+      }
+
+      wrap.appendChild(left);
+      wrap.appendChild(right);
+
+      if (item.hasNote) {
+        const noteInp = document.createElement('input');
+        noteInp.type = 'text';
+        noteInp.className = 'sub-note-input';
+        noteInp.placeholder = '備註保障類型（例如：醫療、危疾、人壽）';
+        noteInp.maxLength = 32;
+        noteInp.value = item.note || '';
+        noteInp.addEventListener('input', (e) => { item.note = e.target.value; });
+        wrap.appendChild(noteInp);
+      }
+
+      box.appendChild(wrap);
+    });
+  }
+
+  function renderReflect() {
+    const box = document.getElementById('reflectList');
+    box.innerHTML = '';
+    const effRetire = Math.max(state.age + 1, state.retireAge - (state.toggles.early ? 5 : 0));
+    const yrsLeft = Math.max(0, effRetire - state.age);
+
+    QUESTIONS.forEach((q) => {
+      const row = document.createElement('div');
+      row.className = 'q-item';
+
+      const qt = document.createElement('div');
+      qt.className = 'q-text';
+      qt.textContent = q.text;
+      if (q.showYears) {
+        const sp = document.createElement('span');
+        sp.className = 'q-sub num';
+        sp.textContent = `（距離 ${effRetire} 歲仲有 ${yrsLeft} 年）`;
+        qt.appendChild(sp);
+      }
+      row.appendChild(qt);
+
+      const pRow = document.createElement('div');
+      pRow.className = 'pill-row';
+      q.opts.forEach((opt, idx) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'q-pill';
+        b.textContent = opt;
+        if (state.answers[q.id] === idx) {
+          b.classList.add(idx === 0 ? 'active-good' : idx === 1 ? 'active-mid' : 'active-bad');
+        }
+        b.addEventListener('click', () => {
+          state.manualAnswers[q.id] = true;
+          state.answers[q.id] = idx;
+          renderReflect();
+          recalcAll(true);
+        });
+        pRow.appendChild(b);
+      });
+      row.appendChild(pRow);
+      box.appendChild(row);
+    });
+  }
+
+  function computeProjection(need, want, future, totalIncome) {
+    const startAge = Math.min(80, Math.max(18, state.age || 35));
+    const rawRetire = Math.min(85, Math.max(startAge + 1, state.retireAge || 65));
+    const retireAge = state.toggles.early ? Math.max(startAge + 1, rawRetire - 5) : rawRetire;
+    const endAge = 100;
+
+    const livingMonthly = need + want;
+    // Monthly savings for Red Current Track
+    const monthlySave = totalIncome > 0
+      ? Math.max(0, totalIncome - livingMonthly)
+      : future;
+    // Green Planned Track responds to Part 3 (future) as well as extra monthly planned savings & delay
+    const basePlanSave = Math.max(monthlySave, future);
+    const planAdd = Math.max(0, state.planMonthlyAdd || 0);
+    const delayYrs = Math.max(0, state.delayYears || 0);
+
+    const infRate = state.toggles.inf ? 0.03 : 0.0;
+    const curRate = 0.015;  // Bank / conservative cash track
+    const planRate = 0.055; // Structured long-term planning curve (illustrative)
+
+    // Medical escalation per month in current currency
+    const medUnit = state.currency === 'HKD' ? 1 : (1 / FX);
+
+    const points = [];
+    let balCur = state.currentSavings;
+    let balPlan = state.currentSavings;
+    let depleteAge = null;
+    let atRetireCur = balCur;
+    let atRetirePlan = balPlan;
+
+    for (let a = startAge; a <= endAge; a++) {
+      const yrsFromNow = a - startAge;
+      const infNow = Math.pow(1 + infRate, yrsFromNow);
+      const medBaseMonthly = a >= 85 ? 24000 : a >= 75 ? 16000 : 8000;
+      const medInf = state.toggles.inf ? Math.pow(1.03, Math.max(0, a - retireAge)) : 1;
+      const medNow = (a >= retireAge && state.toggles.med)
+        ? (medBaseMonthly * medUnit * medInf)
+        : 0;
+      const monthlySpendAtAge = livingMonthly * infNow + medNow;
+      points.push({ age: a, cur: balCur, plan: balPlan, monthlySpend: monthlySpendAtAge });
+      if (a === retireAge) {
+        atRetireCur = balCur;
+        atRetirePlan = balPlan;
+      }
+      if (depleteAge === null && a >= retireAge && balCur <= 0) {
+        depleteAge = a;
+      }
+
+      if (a < retireAge) {
+        const annualCurAdd = monthlySave * 12;
+        balCur = balCur * (1 + curRate) + annualCurAdd;
+        if (a < startAge + delayYrs) {
+          balPlan = balPlan * (1 + curRate) + annualCurAdd;
+        } else {
+          const annualPlanAdd = basePlanSave * 12 + planAdd * 12;
+          balPlan = balPlan * (1 + planRate) + annualPlanAdd;
+        }
+      } else {
+        const infFactor = Math.pow(1 + infRate, yrsFromNow);
+        const baseSpend = livingMonthly * 12 * infFactor;
+        let extraMed = 0;
+        if (state.toggles.med) {
+          // Realistic HK private medical insurance + out-of-pocket reserve from retirement onward
+          const medMonthly = a >= 85 ? 24000 : a >= 75 ? 16000 : 8000;
+          const medInfFactor = state.toggles.inf ? Math.pow(1.03, Math.max(0, a - retireAge)) : 1;
+          extraMed = medMonthly * medUnit * medInfFactor * 12;
+        }
+        const totalAnnualOut = baseSpend + extraMed;
+
+        balCur = (balCur > 0 ? balCur * (1 + curRate) : balCur) - totalAnnualOut;
+        balPlan = (balPlan > 0 ? balPlan * (1 + planRate) : balPlan) - totalAnnualOut;
+      }
+    }
+
+    return {
+      startAge,
+      retireAge,
+      endAge,
+      monthlySave,
+      livingMonthly,
+      points,
+      depleteAge,
+      atRetireCur,
+      atRetirePlan,
+      endPlan: points[points.length - 1].plan,
+      endCur: points[points.length - 1].cur
+    };
+  }
+
+  function renderLifelineSVG(proj) {
+    const svg = document.getElementById('lifelineSvg');
+    const W = 500, H = 248;
+    const padL = 64, padR = 72, padT = 28, padB = 30;
+    const cw = W - padL - padR;
+    const ch = H - padT - padB;
+
+    const pts = proj.points;
+    let maxV = 100000 * (state.currency === 'HKD' ? 1 : 1 / FX);
+    let minV = 0;
+    pts.forEach(p => {
+      maxV = Math.max(maxV, p.cur, state.toggles.plan ? p.plan : 0);
+      minV = Math.min(minV, p.cur, state.toggles.plan ? p.plan : 0);
+    });
+    // Clamp deep negatives so chart stays readable
+    minV = Math.max(minV, -maxV * 0.45);
+    maxV = maxV * 1.12;
+    const rangeV = Math.max(1, maxV - minV);
+
+    const xOf = (age) => padL + ((age - proj.startAge) / Math.max(1, proj.endAge - proj.startAge)) * cw;
+    const yOf = (val) => {
+      const clamped = Math.max(minV, Math.min(maxV, val));
+      return padT + ((maxV - clamped) / rangeV) * ch;
+    };
+
+    const yZero = yOf(0);
+    const xRetire = xOf(proj.retireAge);
+
+    const curPath = pts.map((p, i) => `${i === 0 ? 'M' : 'L'} ${xOf(p.age).toFixed(1)} ${yOf(p.cur).toFixed(1)}`).join(' ');
+    const planPath = pts.map((p, i) => `${i === 0 ? 'M' : 'L'} ${xOf(p.age).toFixed(1)} ${yOf(p.plan).toFixed(1)}`).join(' ');
+
+    const inspectAge = Math.min(100, Math.max(proj.startAge, state.inspectAge));
+    const inspectPt = pts.find(p => p.age === inspectAge) || pts[0];
+    const xIns = xOf(inspectPt.age);
+    const yInsCur = yOf(inspectPt.cur);
+    const yInsPlan = yOf(inspectPt.plan);
+
+    const midAge = Math.round((proj.startAge + proj.retireAge) / 2);
+    const lateAge = Math.round((proj.retireAge + 100) / 2);
+
+    const isLight = state.theme === 'light';
+    const cRisk = isLight ? '#C4603C' : '#DF825F';
+    const cRiskTxt = isLight ? '#A84A29' : '#F2B199';
+    const cSafe = isLight ? '#2F7D5E' : '#55A684';
+    const cSafeTxt = isLight ? '#22664B' : '#9AD7BC';
+    const cGold = isLight ? '#A67B2E' : '#D6AB5E';
+    const cGoldBg = isLight ? '#F7F0E2' : '#362E20';
+    const cGoldTxt = isLight ? '#8A6420' : '#F2D79B';
+    const cNeed = isLight ? '#48638A' : '#8AA2C8';
+    const cMuted = isLight ? '#6E665E' : '#ABA398';
+    const cGrid = isLight ? '#EAE3D7' : '#302B27';
+    const cZero = isLight ? '#A69D93' : '#6B625B';
+    const cRiskBg = isLight ? '#FBECE6' : '#3B251E';
+    const cDotStroke = isLight ? '#FFFFFF' : '#F4EFE6';
+
+    let html = '';
+    // Subtle phase shading: Working vs Retired
+    html += `<rect x="${padL}" y="${padT}" width="${Math.max(0, xRetire - padL).toFixed(1)}" height="${(H - padB - padT).toFixed(1)}" fill="rgba(138,162,200,0.07)"/>`;
+    html += `<rect x="${xRetire.toFixed(1)}" y="${padT}" width="${Math.max(0, W - padR - xRetire).toFixed(1)}" height="${(H - padB - padT).toFixed(1)}" fill="rgba(214,171,94,0.06)"/>`;
+    if (xRetire - padL > 65) {
+      html += `<text x="${((padL + xRetire) / 2).toFixed(1)}" y="${padT - 8}" text-anchor="middle" font-size="9.5" font-weight="700" fill="${cNeed}">💼 搵錢儲蓄期</text>`;
+    }
+    if (W - padR - xRetire > 65) {
+      html += `<text x="${((xRetire + W - padR) / 2).toFixed(1)}" y="${padT - 8}" text-anchor="middle" font-size="9.5" font-weight="700" fill="${cGold}">🏖️ 退休用錢期</text>`;
+    }
+    // Danger zone below $0
+    if (yZero < H - padB) {
+      html += `<rect x="${padL}" y="${yZero.toFixed(1)}" width="${cw}" height="${(H - padB - yZero).toFixed(1)}" fill="rgba(223,130,95,0.12)"/>`;
+    }
+    // Grid lines with clear K/M Y-axis ticks
+    const midPosV = maxV / 2;
+    const yMidPos = yOf(midPosV);
+    html += `<line x1="${padL}" y1="${padT}" x2="${W - padR}" y2="${padT}" stroke="${cGrid}" stroke-dasharray="3,3"/>`;
+    html += `<line x1="${padL}" y1="${yMidPos.toFixed(1)}" x2="${W - padR}" y2="${yMidPos.toFixed(1)}" stroke="${cGrid}" stroke-dasharray="3,3"/>`;
+    // Zero line
+    html += `<line x1="${padL}" y1="${yZero.toFixed(1)}" x2="${W - padR}" y2="${yZero.toFixed(1)}" stroke="${cZero}" stroke-width="1.4"/>`;
+    html += `<text x="${padL - 6}" y="${padT + 4}" text-anchor="end" font-size="10" font-weight="700" fill="${cMuted}">${fmtKM(maxV)}</text>`;
+    html += `<text x="${padL - 6}" y="${(yMidPos + 4).toFixed(1)}" text-anchor="end" font-size="10" font-weight="700" fill="${cMuted}">${fmtKM(midPosV)}</text>`;
+    html += `<text x="${padL - 6}" y="${(yZero + 4).toFixed(1)}" text-anchor="end" font-size="10" font-weight="700" fill="${cRisk}">$0銜接位</text>`;
+    if (minV < -1000 && (H - padB - yZero) > 22) {
+      html += `<text x="${padL - 6}" y="${(H - padB - 2).toFixed(1)}" text-anchor="end" font-size="9.5" fill="${cRisk}">${fmtKM(minV)}</text>`;
+    }
+
+    // Retirement vertical line
+    html += `<line x1="${xRetire.toFixed(1)}" y1="${padT}" x2="${xRetire.toFixed(1)}" y2="${H - padB}" stroke="${cGold}" stroke-width="1.3" stroke-dasharray="4,3"/>`;
+    html += `<rect x="${(xRetire - 34).toFixed(1)}" y="2" width="68" height="16" rx="4" fill="${cGoldBg}" stroke="${cGold}" stroke-width="0.8"/>`;
+    html += `<text x="${xRetire.toFixed(1)}" y="13.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="${cGoldTxt}">${proj.retireAge}歲退休</text>`;
+
+    // Curves
+    if (state.toggles.plan) {
+      html += `<path d="${planPath}" fill="none" stroke="${cSafe}" stroke-width="2.8" stroke-linecap="round"/>`;
+    }
+    html += `<path d="${curPath}" fill="none" stroke="${cRisk}" stroke-width="2.8" stroke-linecap="round"/>`;
+
+    // Deplete marker with clear callout label
+    if (proj.depleteAge !== null) {
+      const xd = xOf(proj.depleteAge);
+      const bx = Math.min(W - padR - 42, Math.max(padL + 42, xd));
+      html += `<circle cx="${xd.toFixed(1)}" cy="${yZero.toFixed(1)}" r="5.5" fill="${cRisk}" stroke="${cDotStroke}" stroke-width="1.5"/>`;
+      html += `<rect x="${(bx - 40).toFixed(1)}" y="${(yZero + 7).toFixed(1)}" width="80" height="17" rx="4" fill="${cRiskBg}" stroke="${cRisk}" stroke-width="0.9"/>`;
+      html += `<text x="${bx.toFixed(1)}" y="${(yZero + 18.5).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="700" fill="${cRiskTxt}">${proj.depleteAge}歲需銜接</text>`;
+    }
+
+    // Direct milestone labels on curves (Retirement Peak + Age 100 End) with clean vertical spacing
+    const clampY = (y) => Math.min(H - padB - 4, Math.max(padT + 11, y));
+
+    const yRetCur = yOf(proj.atRetireCur);
+    if (proj.atRetireCur > 0) {
+      html += `<circle cx="${xRetire.toFixed(1)}" cy="${yRetCur.toFixed(1)}" r="4" fill="${cGold}"/>`;
+      if (Math.abs(inspectPt.age - proj.retireAge) > 3) {
+        html += `<text x="${(xRetire - 6).toFixed(1)}" y="${clampY(yRetCur - 8).toFixed(1)}" text-anchor="end" font-size="10" font-weight="800" fill="${cGoldTxt}">${fmtKM(proj.atRetireCur)}</text>`;
+      }
+    }
+
+    const yEndCur = yOf(proj.endCur);
+    let yEndCurLbl = clampY(yEndCur + 3.5);
+    if (state.toggles.plan) {
+      const yEndPlan = yOf(proj.endPlan);
+      let yEndPlanLbl = clampY(yEndPlan + 3.5);
+      if (Math.abs(yEndPlanLbl - yEndCurLbl) < 18) {
+        if (yEndPlan <= yEndCur) {
+          yEndPlanLbl = clampY(yEndPlan - 7);
+          yEndCurLbl = clampY(yEndPlanLbl + 18);
+          if (yEndCurLbl - yEndPlanLbl < 17) yEndPlanLbl = clampY(yEndCurLbl - 18);
+        } else {
+          yEndCurLbl = clampY(yEndCur - 7);
+          yEndPlanLbl = clampY(yEndCurLbl + 18);
+          if (yEndPlanLbl - yEndCurLbl < 17) yEndCurLbl = clampY(yEndPlanLbl - 18);
+        }
+      }
+      html += `<circle cx="${xOf(100).toFixed(1)}" cy="${yEndPlan.toFixed(1)}" r="4" fill="${cSafe}"/>`;
+      const endPlanTxt = proj.endPlan > 0 ? `庫${fmtKM(proj.endPlan)}` : fmtKM(proj.endPlan);
+      html += `<text x="${(xOf(100) + 6).toFixed(1)}" y="${yEndPlanLbl.toFixed(1)}" text-anchor="start" font-size="10" font-weight="800" fill="${cSafe}">${endPlanTxt}</text>`;
+    }
+    html += `<text x="${(xOf(100) + 6).toFixed(1)}" y="${yEndCurLbl.toFixed(1)}" text-anchor="start" font-size="10" font-weight="800" fill="${cRisk}">${proj.endCur <= 0 ? '$0' : fmtKM(proj.endCur)}</text>`;
+
+    // Inspect cursor hairline + live non-overlapping tags (clean font, no outline)
+    html += `<line x1="${xIns.toFixed(1)}" y1="${padT}" x2="${xIns.toFixed(1)}" y2="${H - padB}" stroke="${cGold}" stroke-width="1.5"/>`;
+    const tagRight = xIns < (W - padR - 76);
+    const tx = tagRight ? xIns + 8 : xIns - 8;
+    const anchor = tagRight ? 'start' : 'end';
+
+    const curTagTxt = (inspectPt.cur <= 0 && inspectPt.age >= proj.retireAge) ? '需銜接' : fmtKM(inspectPt.cur);
+    let curTagY = clampY(yInsCur - 9);
+    let planTagY = clampY(yInsPlan - 9);
+
+    if (state.toggles.plan) {
+      if (Math.abs(planTagY - curTagY) < 20) {
+        if (yInsPlan <= yInsCur) {
+          planTagY = clampY(yInsPlan - 10);
+          curTagY = clampY(Math.max(yInsCur + 15, planTagY + 20));
+          if (curTagY - planTagY < 18) planTagY = clampY(curTagY - 20);
+        } else {
+          curTagY = clampY(yInsCur - 10);
+          planTagY = clampY(Math.max(yInsPlan + 15, curTagY + 20));
+          if (planTagY - curTagY < 18) curTagY = clampY(planTagY - 20);
+        }
+      }
+      html += `<circle cx="${xIns.toFixed(1)}" cy="${yInsPlan.toFixed(1)}" r="5.5" fill="${cSafe}" stroke="${cDotStroke}" stroke-width="1.5"/>`;
+      const planTagTxt = inspectPt.plan <= 0 ? '需銜接' : fmtKM(inspectPt.plan);
+      html += `<text x="${tx.toFixed(1)}" y="${planTagY.toFixed(1)}" text-anchor="${anchor}" font-size="10.5" font-weight="800" fill="${cSafeTxt}">${planTagTxt}</text>`;
+    }
+
+    html += `<circle cx="${xIns.toFixed(1)}" cy="${yInsCur.toFixed(1)}" r="5.5" fill="${cRisk}" stroke="${cDotStroke}" stroke-width="1.5"/>`;
+    html += `<text x="${tx.toFixed(1)}" y="${curTagY.toFixed(1)}" text-anchor="${anchor}" font-size="10.5" font-weight="800" fill="${cRiskTxt}">${curTagTxt}</text>`;
+
+    // X-axis labels
+    const ticks = [proj.startAge, midAge, proj.retireAge, lateAge, 100];
+    const uniq = [...new Set(ticks)];
+    uniq.forEach(a => {
+      const col = a === proj.retireAge ? cGold : cMuted;
+      html += `<text x="${xOf(a).toFixed(1)}" y="${H - 10}" text-anchor="middle" font-size="10.5" font-weight="700" fill="${col}">${a}歲</text>`;
+    });
+
+    svg.innerHTML = html;
+
+    // Update inspect readout
+    document.getElementById('inspectAgeTxt').textContent = inspectPt.age;
+    document.getElementById('inspectSpend').textContent = fmtShort(inspectPt.monthlySpend) + '/月';
+    const curEl = document.getElementById('inspectCur');
+    if (inspectPt.cur <= 0 && inspectPt.age >= proj.retireAge) {
+      curEl.textContent = '需銜接';
+      curEl.style.color = 'var(--risk)';
+    } else {
+      curEl.textContent = fmtShort(inspectPt.cur);
+      curEl.style.color = inspectPt.age < proj.retireAge ? 'var(--ink)' : 'var(--risk)';
+    }
+    document.getElementById('inspectPlan').textContent = inspectPt.plan <= 0 ? '需銜接' : fmtShort(inspectPt.plan);
+    document.getElementById('inspectPlanWrap').style.display = state.toggles.plan ? 'block' : 'none';
+
+    const stEl = document.getElementById('inspectStage');
+    if (inspectPt.age < proj.retireAge) {
+      stEl.textContent = '💼 搵錢儲蓄期';
+      stEl.className = 'stage-pill work';
+    } else if (inspectPt.cur <= 0) {
+      stEl.textContent = '✦ 需現金流銜接';
+      stEl.className = 'stage-pill danger';
+    } else {
+      stEl.textContent = '🏖️ 退休食老本期';
+      stEl.className = 'stage-pill retire';
+    }
+
+    // Update quick-jump buttons labels & active highlight
+    document.querySelectorAll('#jumpRow .jump-btn').forEach(btn => {
+      const k = btn.dataset.jump;
+      let targetA = proj.retireAge;
+      if (k === 'start') { targetA = proj.startAge; btn.textContent = `現在 ${proj.startAge}歲`; }
+      else if (k === 'retire') { targetA = proj.retireAge; btn.textContent = `退休 ${proj.retireAge}歲`; }
+      else if (k === 'deplete') {
+        if (proj.depleteAge !== null) {
+          targetA = proj.depleteAge;
+          btn.textContent = `銜接 ${proj.depleteAge}歲`;
+          btn.style.display = 'inline-block';
+        } else {
+          btn.style.display = 'none';
+          return;
+        }
+      } else if (k === '85') { targetA = 85; btn.textContent = '85歲'; }
+      else if (k === '100') { targetA = 100; btn.textContent = '100歲'; }
+      btn.classList.toggle('active', inspectPt.age === targetA);
+    });
+  }
+
+  function updatePlanSimulator(proj) {
+    const simBox = document.getElementById('planSimBox');
+    if (!simBox) return;
+    simBox.style.display = state.toggles.plan ? 'block' : 'none';
+
+    const r = 0.055;
+    const yrsTotal = Math.max(1, proj.retireAge - proj.startAge);
+    const addM = Math.max(0, state.planMonthlyAdd || 0);
+    // If user entered $0 extra, still illustrate using base monthly savings (or HK$2,000 fallback) for the delay comparison math
+    const demoBase = state.currency === 'HKD' ? 2000 : Math.round(2000 / FX / 10) * 10;
+    const calcM = addM > 0 ? addM : (proj.monthlySave > 0 ? proj.monthlySave : demoBase);
+    const annualP = calcM * 12;
+
+    const fvFactor = (n) => (Math.pow(1 + r, n) - 1) / r;
+    const fvNow = annualP * fvFactor(yrsTotal);
+    const totalPrincipal = annualP * yrsTotal;
+    const mult = totalPrincipal > 0 ? (fvNow / totalPrincipal).toFixed(1) : '1.0';
+
+    const cmpDelay = state.delayYears > 0 ? state.delayYears : 5;
+    const effDelay = Math.min(cmpDelay, Math.max(1, yrsTotal - 1));
+    const yrsLate = Math.max(1, yrsTotal - effDelay);
+    const fvLateSame = annualP * fvFactor(yrsLate);
+    const reqMonthlyLate = Math.round(fvNow / (12 * fvFactor(yrsLate)));
+    const extraMonthlyLate = Math.max(0, reqMonthlyLate - calcM);
+    const extraPct = calcM > 0 ? Math.round((extraMonthlyLate / calcM) * 100) : 0;
+    const lostGain = Math.max(0, fvNow - fvLateSame);
+
+    const nowBoxEl = document.getElementById('psNowVal');
+    if (state.delayYears === 0) {
+      const lblPrefix = addM > 0 ? `今日起月儲 ${fmt(calcM)}` : `按月儲 ${fmt(calcM)} 計`;
+      document.getElementById('psNowLbl').textContent = `${lblPrefix}・${proj.retireAge}歲滾出`;
+      nowBoxEl.textContent = fmtShort(fvNow);
+      nowBoxEl.style.color = 'var(--safe-text)';
+      document.getElementById('psNowMeta').textContent = `總本金 ${fmtShort(totalPrincipal)}・複利 ${mult}倍`;
+
+      document.getElementById('psLateLbl').textContent = `若遲 ${effDelay} 年先儲・要追返同一筆錢`;
+      document.getElementById('psLateVal').textContent = `每月需 ${fmt(reqMonthlyLate)}`;
+      document.getElementById('psLateMeta').textContent = `每月多供 ${fmt(extraMonthlyLate)}（+${extraPct}%）｜唔加碼少收 ${fmtShort(lostGain)}`;
+    } else {
+      const latePrincipal = annualP * yrsLate;
+      document.getElementById('psNowLbl').textContent = `遲 ${effDelay} 年先月儲 ${fmt(calcM)}・${proj.retireAge}歲只得`;
+      nowBoxEl.textContent = fmtShort(fvLateSame);
+      nowBoxEl.style.color = 'var(--future)';
+      document.getElementById('psNowMeta').textContent = `比今日開始少收 ${fmtShort(lostGain)}（本金 ${fmtShort(latePrincipal)}）`;
+
+      document.getElementById('psLateLbl').textContent = `遲 ${effDelay} 年想追返 ${fmtShort(fvNow)}`;
+      document.getElementById('psLateVal').textContent = `每月需 ${fmt(reqMonthlyLate)}`;
+      document.getElementById('psLateMeta').textContent = `每月要多供 ${fmt(extraMonthlyLate)}（貴咗 +${extraPct}%）`;
+    }
+
+    // Sync active states on quick chips & delay buttons
+    const curUnit = state.currency === 'HKD' ? 1 : (1 / FX);
+    document.querySelectorAll('#planAddChips .ps-chip').forEach(btn => {
+      const baseAmt = parseInt(btn.dataset.add, 10) || 0;
+      const targetAmt = baseAmt === 0 ? 0 : Math.round((baseAmt * curUnit) / 10) * 10;
+      btn.textContent = baseAmt === 0 ? '+$0' : `+${fmtShort(targetAmt).replace(sym(), '$')}`;
+      btn.classList.toggle('active', Math.abs(addM - targetAmt) <= 10);
+    });
+    document.querySelectorAll('#delayRow .ps-delay-btn').forEach(btn => {
+      const d = parseInt(btn.dataset.delay, 10) || 0;
+      btn.classList.remove('active-now', 'active-late');
+      if (d === state.delayYears) {
+        btn.classList.add(d === 0 ? 'active-now' : 'active-late');
+      }
+    });
+  }
+
+  function calcHKTaxAndMPF(monthlySalaryDisplay) {
+    const rate = state.currency === 'USD' ? FX : 1;
+    const mHkd = Math.max(0, monthlySalaryDisplay * rate);
+    const mpfMonthHkd = mHkd < 7100 ? 0 : Math.min(1500, Math.round(mHkd * 0.05));
+    const mpfYearHkd = mpfMonthHkd * 12;
+    const annualIncomeHkd = mHkd * 12;
+    const netIncomeHkd = Math.max(0, annualIncomeHkd - Math.min(18000, mpfYearHkd));
+    const basicAllowanceHkd = 145000;
+    const nciHkd = Math.max(0, netIncomeHkd - basicAllowanceHkd);
+
+    let progTaxHkd = 0;
+    let bandCode = 0;
+    if (nciHkd > 0) {
+      progTaxHkd += Math.min(nciHkd, 50000) * 0.02;
+      bandCode = 2;
+      if (nciHkd > 50000) {
+        progTaxHkd += Math.min(nciHkd - 50000, 50000) * 0.06;
+        bandCode = 6;
+      }
+      if (nciHkd > 100000) {
+        progTaxHkd += Math.min(nciHkd - 100000, 50000) * 0.10;
+        bandCode = 10;
+      }
+      if (nciHkd > 150000) {
+        progTaxHkd += Math.min(nciHkd - 150000, 50000) * 0.14;
+        bandCode = 14;
+      }
+      if (nciHkd > 200000) {
+        progTaxHkd += (nciHkd - 200000) * 0.17;
+        bandCode = 17;
+      }
+    }
+
+    const stdTaxHkd = netIncomeHkd <= 5000000
+      ? netIncomeHkd * 0.15
+      : 5000000 * 0.15 + (netIncomeHkd - 5000000) * 0.16;
+
+    const useStandard = nciHkd > 0 && stdTaxHkd < progTaxHkd;
+    const taxYearHkd = Math.round(useStandard ? stdTaxHkd : progTaxHkd);
+    const stdBandLabel = netIncomeHkd > 5000000 ? '標準 16%' : '標準 15%';
+    const bandLabel = taxYearHkd <= 0 ? '免稅' : (useStandard ? stdBandLabel : `${bandCode}% 稅階`);
+    const activeSeg = taxYearHkd <= 0 ? 0 : (useStandard ? 17 : bandCode);
+
+    return {
+      mpfMonth: Math.round(mpfMonthHkd / rate),
+      mpfYear: Math.round(mpfYearHkd / rate),
+      taxYear: Math.round(taxYearHkd / rate),
+      bandCode,
+      activeSeg,
+      bandLabel,
+      useStandard,
+      mpfCapped: mHkd > 30000,
+    };
+  }
+
+  function updateTaxEstimateUI() {
+    const est = calcHKTaxAndMPF(state.salary);
+    const sym = state.currency === 'USD' ? 'US$' : 'HK$';
+    const mpfEl = document.getElementById('estMpfVal');
+    const taxEl = document.getElementById('estTaxVal');
+    const barEl = document.getElementById('estTaxBar');
+    const noteEl = document.getElementById('estTaxNote');
+    const resetBtn = document.getElementById('btnTaxReset');
+    if (!mpfEl || !taxEl || !barEl) return est;
+
+    mpfEl.textContent = `${sym}${est.mpfMonth.toLocaleString('en-US')}`;
+    taxEl.textContent = fmtShort(est.taxYear);
+    barEl.textContent = est.bandLabel;
+    barEl.style.color = est.taxYear <= 0 ? '#1A4D3B' : '#8C2D3F';
+
+    const order = [0, 2, 6, 10, 14, 17];
+    const activeIdx = order.indexOf(est.activeSeg);
+    document.querySelectorAll('#taxBarsTrack .tax-seg').forEach((seg, idx) => {
+      seg.classList.remove('passed', 'current');
+      if (idx < activeIdx) seg.classList.add('passed');
+      if (idx === activeIdx) seg.classList.add('current');
+    });
+
+    if (resetBtn) resetBtn.classList.toggle('show', Boolean(state.taxManual));
+
+    if (state.salary <= 0) {
+      noteEl.textContent = '入每月人工即自動計 MPF（上限 HK$1,500／月）及單身基本免稅額 HK$145,000 後嘅預估稅階；如有扣稅項目可直接改寫上方稅額。';
+    } else if (est.taxYear <= 0) {
+      noteEl.textContent = `每月僱員 MPF 供款 ${sym}${est.mpfMonth.toLocaleString('en-US')}（年供 ${sym}${est.mpfYear.toLocaleString('en-US')}）；扣減後未超過 2026/27 基本免稅額 HK$145,000，預估免交薪俸稅。`;
+    } else if (est.useStandard) {
+      noteEl.textContent = `已自動改用較抵嘅兩級制標準稅率（${est.bandLabel}）；可透過 VHIS／TVC／合資格年金等扣稅項目規劃省稅空間。`;
+    } else {
+      noteEl.textContent = `每加 HK$1 應課稅收入正處於 ${est.bandLabel}（已扣 MPF ${est.mpfCapped ? '上限 HK$1,500/月' : `${sym}${est.mpfMonth.toLocaleString('en-US')}/月`} 及基本免稅額 HK$145,000）。實際稅額視乎個人免稅額及扣稅項目。`;
+    }
+    return est;
+  }
+
+  function recalcAll(skipAutoReflect) {
+    const need = state.items.need.reduce((s, x) => s + x.val, 0);
+    const want = state.items.want.reduce((s, x) => s + x.val, 0);
+    const future = state.items.future.reduce((s, x) => s + x.val, 0);
+    const totalOut = need + want + future;
+    updateTaxEstimateUI();
+    const totalIncome = state.salary + state.otherIncome;
+    const monthlySurplus = totalIncome > 0 ? (totalIncome - need - want) : future;
+
+    // Update section headers
+    document.getElementById('sumIncome').textContent = fmt(totalIncome);
+    document.getElementById('sumNeed').textContent = fmt(need);
+    document.getElementById('sumWant').textContent = fmt(want);
+    document.getElementById('sumFuture').textContent = fmt(future);
+
+    // Update Donut & KPIs
+    document.getElementById('kpiOut').textContent = fmt(totalOut);
+    document.getElementById('kpiSurplus').textContent = (monthlySurplus >= 0 ? '+' : '') + fmt(monthlySurplus);
+    const surTile = document.getElementById('kpiSurplusTile');
+    surTile.className = 'kpi-tile ' + (monthlySurplus >= 0 ? 'good' : 'bad');
+
+    const saveRate = totalIncome > 0 ? Math.round((Math.max(0, monthlySurplus) / totalIncome) * 100) : (totalOut > 0 ? Math.round((future / totalOut) * 100) : 0);
+    const srTag = document.getElementById('saveRateTag');
+    srTag.textContent = `儲蓄力 ${saveRate}%`;
+    srTag.className = 'sec-badge ' + (saveRate >= 20 ? 'safe' : '');
+
+    const C = 2 * Math.PI * 46; // 289.03
+    const pNeed = totalOut > 0 ? need / totalOut : 0;
+    const pWant = totalOut > 0 ? want / totalOut : 0;
+    const pFuture = totalOut > 0 ? future / totalOut : 0;
+
+    const lNeed = C * pNeed;
+    const lWant = C * pWant;
+    const lFuture = C * pFuture;
+
+    const aNeed = document.getElementById('arcNeed');
+    const aWant = document.getElementById('arcWant');
+    const aFuture = document.getElementById('arcFuture');
+    aNeed.setAttribute('stroke-dasharray', `${lNeed.toFixed(2)} ${C.toFixed(2)}`);
+    aNeed.setAttribute('stroke-dashoffset', '0');
+    aWant.setAttribute('stroke-dasharray', `${lWant.toFixed(2)} ${C.toFixed(2)}`);
+    aWant.setAttribute('stroke-dashoffset', (-lNeed).toFixed(2));
+    aFuture.setAttribute('stroke-dasharray', `${lFuture.toFixed(2)} ${C.toFixed(2)}`);
+    aFuture.setAttribute('stroke-dashoffset', (-(lNeed + lWant)).toFixed(2));
+
+    document.getElementById('donutCenterVal').textContent = Math.round(pFuture * 100) + '%';
+    document.getElementById('legNeedAmt').textContent = fmt(need);
+    document.getElementById('legWantAmt').textContent = fmt(want);
+    document.getElementById('legFutureAmt').textContent = fmt(future);
+    document.getElementById('legNeedPct').textContent = `佔支出 ${Math.round(pNeed * 100)}%` + (totalIncome > 0 ? `・佔收入 ${Math.round((need / totalIncome) * 100)}%` : '');
+    document.getElementById('legWantPct').textContent = `佔支出 ${Math.round(pWant * 100)}%` + (totalIncome > 0 ? `・佔收入 ${Math.round((want / totalIncome) * 100)}%` : '');
+    document.getElementById('legFuturePct').textContent = `佔支出 ${Math.round(pFuture * 100)}%` + (totalIncome > 0 ? `・佔收入 ${Math.round((future / totalIncome) * 100)}%` : '');
+
+    // Auto-fill reflection answers if not manually clicked
+    const insItem = state.items.need.find(x => x.id === 'n_ins');
+    const insVal = insItem ? insItem.val : 0;
+    const invItem = state.items.future.find(x => x.id === 'f_inv');
+    const invVal = invItem ? invItem.val : 0;
+    const learnItem = state.items.future.find(x => x.id === 'f_learn');
+    const learnVal = learnItem ? learnItem.val : 0;
+    const saveInvVal = future - learnVal;
+
+    // Lifeline Projection (computed first so reflection answers & score react immediately to cash flow)
+    const proj = computeProjection(need, want, future, totalIncome);
+
+    if (!skipAutoReflect && (totalOut > 0 || totalIncome > 0)) {
+      if (!state.manualAnswers.q1) {
+        if (monthlySurplus < 0) state.answers.q1 = 2;
+        else if (saveRate >= 20 && saveInvVal > 0) state.answers.q1 = 0;
+        else if (monthlySurplus > 0 || saveInvVal > 0) state.answers.q1 = 1;
+        else state.answers.q1 = 2;
+      }
+      if (!state.manualAnswers.q2) state.answers.q2 = invVal > 0 ? 0 : 2;
+      if (!state.manualAnswers.q4) {
+        if (proj.depleteAge === null) state.answers.q4 = 0;
+        else if (proj.depleteAge >= 80) state.answers.q4 = 1;
+        else state.answers.q4 = 2;
+      }
+      if (!state.manualAnswers.q5) state.answers.q5 = insVal > 0 ? 0 : 2;
+      renderReflect();
+    }
+    const slider = document.getElementById('ageSlider');
+    slider.min = proj.startAge;
+    slider.max = 100;
+    if (state.inspectAge < proj.startAge) state.inspectAge = proj.retireAge;
+    slider.value = state.inspectAge;
+
+    document.getElementById('lblRetireAge').textContent = `${proj.retireAge} 歲累積`;
+    document.getElementById('valAtRetire').textContent = fmtShort(proj.atRetireCur);
+
+    const depBadge = document.getElementById('depleteBadge');
+    const depVal = document.getElementById('valDepleteAge');
+    const stAge = document.getElementById('stAge');
+    if (totalOut === 0 && totalIncome === 0 && state.currentSavings === 0) {
+      depBadge.textContent = '輸入數字即計夠使幾耐';
+      depBadge.className = 'sec-badge';
+      depVal.textContent = '—';
+      stAge.textContent = '—';
+    } else if (proj.depleteAge !== null) {
+      depBadge.textContent = `✦ ${proj.depleteAge} 歲起需銜接`;
+      depBadge.className = 'sec-badge';
+      depVal.textContent = `${proj.depleteAge} 歲需銜接`;
+      depVal.style.color = 'var(--risk)';
+      stAge.textContent = `${proj.depleteAge} 歲`;
+      stAge.style.color = 'var(--risk)';
+    } else {
+      depBadge.textContent = '✓ 現有線覆蓋至 100 歲';
+      depBadge.className = 'sec-badge safe';
+      depVal.textContent = '100 歲＋';
+      depVal.style.color = 'var(--safe)';
+      stAge.textContent = '100 歲＋';
+      stAge.style.color = 'var(--safe)';
+    }
+    document.getElementById('valLegacy').textContent = fmtShort(proj.endPlan);
+
+    renderLifelineSVG(proj);
+    updatePlanSimulator(proj);
+
+    // Sticky Bar
+    document.getElementById('stOut').textContent = fmtShort(totalOut);
+    document.getElementById('stSave').textContent = (monthlySurplus >= 0 ? '+' : '') + fmtShort(monthlySurplus);
+    document.getElementById('stSave').style.color = monthlySurplus >= 0 ? 'var(--safe)' : 'var(--risk)';
+
+    // Score & Summary (Live cash-flow & runway responsive across all 5 dimensions)
+    const hasData = (totalOut > 0 || totalIncome > 0 || state.currentSavings > 0);
+    const dimPts = {};
+    const dimLbl = {};
+    const dimCol = {};
+
+    // q1: Savings habit + live cash-flow saving rate (0-20)
+    if (!hasData) {
+      dimPts.q1 = 0; dimLbl.q1 = '未填寫'; dimCol.q1 = 'var(--muted)';
+    } else if (monthlySurplus < 0) {
+      dimPts.q1 = 0; dimLbl.q1 = `入不敷支 ${fmtShort(monthlySurplus)}`; dimCol.q1 = 'var(--risk)';
+    } else {
+      const ratePts = Math.min(20, Math.round((saveRate / 30) * 20));
+      const habitFloor = state.answers.q1 === 0 ? 12 : (state.answers.q1 === 1 ? 6 : 0);
+      dimPts.q1 = state.manualAnswers.q1
+        ? Math.min(20, Math.round((ratePts + (state.answers.q1 === 0 ? 20 : state.answers.q1 === 1 ? 10 : 0)) / 2))
+        : Math.max(habitFloor, ratePts);
+      dimLbl.q1 = `儲蓄力 ${saveRate}%`;
+      dimCol.q1 = dimPts.q1 >= 15 ? 'var(--safe)' : (dimPts.q1 >= 8 ? 'var(--future)' : 'var(--risk)');
+    }
+
+    // q2: Investment presence (0-20)
+    dimPts.q2 = state.answers.q2 === 0 ? 20 : (state.answers.q2 === 1 ? 10 : 0);
+    dimLbl.q2 = state.answers.q2 !== null ? QUESTIONS[1].opts[state.answers.q2] : '未點選';
+    dimCol.q2 = dimPts.q2 >= 15 ? 'var(--safe)' : (dimPts.q2 >= 8 ? 'var(--future)' : 'var(--risk)');
+
+    // q3: Past investment outcome (0-20)
+    dimPts.q3 = state.answers.q3 === 0 ? 20 : (state.answers.q3 === 1 ? 10 : 0);
+    dimLbl.q3 = state.answers.q3 !== null ? QUESTIONS[2].opts[state.answers.q3] : '未點選';
+    dimCol.q3 = dimPts.q3 >= 15 ? 'var(--safe)' : (dimPts.q3 >= 8 ? 'var(--future)' : 'var(--risk)');
+
+    // q4: Retirement readiness + live lifeline runway coverage (0-20)
+    if (!hasData) {
+      dimPts.q4 = 0; dimLbl.q4 = '未填寫'; dimCol.q4 = 'var(--muted)';
+    } else {
+      const span = Math.max(1, 100 - proj.retireAge);
+      const runwayPts = proj.depleteAge === null
+        ? 20
+        : Math.max(0, Math.min(18, Math.round(((proj.depleteAge - proj.retireAge) / span) * 18)));
+      dimPts.q4 = state.manualAnswers.q4
+        ? Math.min(20, Math.round((runwayPts + (state.answers.q4 === 0 ? 20 : state.answers.q4 === 1 ? 10 : 0)) / 2))
+        : runwayPts;
+      dimLbl.q4 = proj.depleteAge === null ? '覆蓋至 100歲＋' : `夠使到 ${proj.depleteAge}歲`;
+      dimCol.q4 = dimPts.q4 >= 15 ? 'var(--safe)' : (dimPts.q4 >= 8 ? 'var(--future)' : 'var(--risk)');
+    }
+
+    // q5: Protection (0-20)
+    dimPts.q5 = state.answers.q5 === 0 ? 20 : (state.answers.q5 === 1 ? 10 : 0);
+    dimLbl.q5 = state.answers.q5 !== null ? QUESTIONS[4].opts[state.answers.q5] : '未點選';
+    dimCol.q5 = dimPts.q5 >= 15 ? 'var(--safe)' : (dimPts.q5 >= 8 ? 'var(--future)' : 'var(--risk)');
+
+    let score = dimPts.q1 + dimPts.q2 + dimPts.q3 + dimPts.q4 + dimPts.q5;
+    const alerts = [];
+    if (hasData) {
+      if (monthlySurplus < 0) alerts.push(`⚠ 每月入不敷支 ${fmtShort(monthlySurplus)}`);
+      if (insVal <= 0) alerts.push('⚠ 醫療／保障未配置');
+      if (saveInvVal <= 0) alerts.push('⚠ 未見長線退休儲備');
+      if (proj.depleteAge !== null) alerts.push(`✦ ${proj.depleteAge} 歲起需現金流銜接`);
+      if (alerts.length > 0 && score > 86) score = 86;
+    }
+
+    document.getElementById('sumName').textContent = state.name.trim() || '你';
+    document.getElementById('scoreNum').textContent = score;
+
+    // Populate per-question breakdown rows with live scores
+    const bdBody = document.getElementById('scoreBreakdownBody');
+    if (bdBody) {
+      bdBody.innerHTML = QUESTIONS.map(q => {
+        const pts = dimPts[q.id];
+        const lbl = dimLbl[q.id];
+        const col = dimCol[q.id];
+        return `<tr><td>${q.short}</td><td style="color:${col}; font-weight:700;">${lbl}</td><td class="num" style="text-align:right; font-weight:800; color:${col};">${pts} / 20</td></tr>`;
+      }).join('');
+    }
+
+    // Highlight active grading tier
+    ['tierA', 'tierB', 'tierC', 'tierD'].forEach(id => {
+      const tr = document.getElementById(id);
+      if (tr) tr.classList.remove('active-tier');
+    });
+    if (totalOut > 0 || totalIncome > 0) {
+      const activeId = score >= 85 ? 'tierA' : score >= 60 ? 'tierB' : score >= 40 ? 'tierC' : 'tierD';
+      const activeTr = document.getElementById(activeId);
+      if (activeTr) activeTr.classList.add('active-tier');
+    }
+
+    let sTitle = '入幾個數，即刻睇清現況';
+    let sDesc = '睇清楚每月流向同生命線，再決定下一步';
+    let aNote = '先睇清每月流向同 65 歲後戶口夠使幾耐，再決定邊條線需要加固。';
+    if (totalOut > 0 || totalIncome > 0) {
+      if (score >= 85 && alerts.length === 0) {
+        sTitle = '底氣紮實・結構非常健康';
+        sDesc = '儲蓄、保障同長線視角都到位，可聚焦資產傳承與稅務優化。';
+        aNote = '你嘅現金流紀律好出色！下一步可以檢視點樣令 65 歲後嘅被動現金流更穩健、兼顧長遠傳承。';
+      } else if (score >= 60) {
+        sTitle = '方向正確・尚有加固空間';
+        sDesc = '已有一定理財意識，只要補齊缺口就能令戶口餘額穩守到 100 歲。';
+        aNote = proj.depleteAge
+          ? `你已經行啱一半，但現有軌跡預計 ${proj.depleteAge} 歲會見底；只要將部分儲蓄轉入複利規劃線，結果會完全唔同。`
+          : '整體結構唔錯，建議定期檢視醫療預算同通脹影響，鎖定退休後嘅生活質素。';
+      } else {
+        sTitle = '現金流響警號・值得即刻梳理';
+        sDesc = '唔使驚，睇得見缺口就係改變嘅第一步。';
+        aNote = '而家主動收入仲有空間，最緊要先撥一筆固定比例去「Future」同健康盾牌，幫未來嘅自己減壓。';
+      }
+    }
+    document.getElementById('scoreTitle').textContent = sTitle;
+    document.getElementById('scoreDesc').textContent = sDesc;
+    document.getElementById('ashNote').innerHTML = `<strong>Ashley 依漫短評：</strong>${aNote}`;
+
+    const aBox = document.getElementById('alertChips');
+    aBox.innerHTML = '';
+    if (alerts.length === 0 && (totalOut > 0 || totalIncome > 0)) {
+      const ok = document.createElement('span');
+      ok.className = 'a-chip ok';
+      ok.textContent = '✓ 核心保障與長線配置已啟動';
+      aBox.appendChild(ok);
+    } else {
+      alerts.forEach(txt => {
+        const sp = document.createElement('span');
+        sp.className = 'a-chip';
+        sp.textContent = txt;
+        aBox.appendChild(sp);
+      });
+    }
+    if (state.annualTax > 0) {
+      const tx = document.createElement('span');
+      tx.className = 'a-chip';
+      tx.style.background = 'var(--future-bg)';
+      tx.style.color = '#F8E2B0';
+      tx.style.borderColor = 'rgba(227,182,91,0.45)';
+      tx.textContent = `🧾 年交稅 ${fmtShort(state.annualTax)}・可檢視扣稅規劃空間`;
+      aBox.appendChild(tx);
+    }
+
+    lastCalc = { need, want, future, totalOut, totalIncome, monthlySurplus, saveRate, score, sTitle, aNote, alerts, proj };
+
+    // Build full structured client report for both WhatsApp (1-tap pre-fill) & IG DM (1-tap auto-copy)
+    const fullReport = buildFullReportText();
+    const waHref = `https://wa.me/85291843931?text=${encodeURIComponent(fullReport)}`;
+    const waEl = document.getElementById('waLink');
+    const waTopEl = document.getElementById('waLinkTop');
+    if (waEl) waEl.href = waHref;
+    if (waTopEl) waTopEl.href = waHref;
+  }
+
+  function buildFullReportText() {
+    if (!lastCalc) return 'Hi Ashley！我想搵你傾下我嘅人生生命線規劃。';
+    const { need, want, future, totalOut, totalIncome, monthlySurplus, saveRate, score, sTitle, proj } = lastCalc;
+    const who = state.name.trim() || '未填寫';
+
+    const formatRows = (arr) => {
+      const filled = arr.filter(it => it.val > 0);
+      if (!filled.length) return ['  ・未填寫'];
+      return filled.map(it => {
+        const cleanName = it.name.replace(/^[^\u4e00-\u9fffA-Za-z0-9]+\s*/, '');
+        const noteStr = it.note ? `（${it.note}）` : '';
+        return `  ・${cleanName}${noteStr}：${fmt(it.val)}`;
+      });
+    };
+
+    const depTxt = proj.depleteAge ? `${proj.depleteAge}歲起需銜接` : '夠覆蓋至 100歲＋';
+    const togList = [
+      state.toggles.med ? '高齡醫療 ON' : '高齡醫療 OFF',
+      state.toggles.inf ? '通脹 3% ON' : '通脹 OFF',
+      state.toggles.early ? '提早 5 年退休 ON' : null
+    ].filter(Boolean).join('｜');
+
+    const simTxt = state.planMonthlyAdd > 0
+      ? `+${fmt(state.planMonthlyAdd)}/月（${state.delayYears > 0 ? `遲 ${state.delayYears} 年` : '今日開始'}）`
+      : (state.delayYears > 0 ? `延遲 ${state.delayYears} 年開始` : '按現有儲蓄規劃');
+
+    const qRows = QUESTIONS.map(q => {
+      const idx = state.answers[q.id];
+      const ans = (idx !== null && idx !== undefined) ? q.opts[idx] : '未答';
+      return `  ・${q.short}：${ans}`;
+    });
+
+    const lines = [
+      `🌹 人生生命線・底氣報告`,
+      `━━━━━━━━━━━━━━`,
+      `👤【基本資料】(${state.currency})`,
+      `  稱呼：${who}（${proj.startAge}歲 → ${proj.retireAge}歲退休）`,
+      `  每月收入：${fmt(totalIncome)}`,
+      `  流動儲蓄：${fmtShort(state.currentSavings)}`,
+      `  每月 MPF（估算）：${(state.currency === 'USD' ? 'US$' : 'HK$')}${calcHKTaxAndMPF(state.salary).mpfMonth.toLocaleString('en-US')} / 月`,
+      `  每年交稅：${fmtShort(state.annualTax)}（${calcHKTaxAndMPF(state.salary).bandLabel}）`,
+      ``,
+      `💰【每月現金流】`,
+      `  總轉出：${fmt(totalOut)}`,
+      `  淨儲蓄：${fmt(monthlySurplus)}（儲蓄力 ${saveRate}%）`,
+      ``,
+      `▸ 必需開支｜${fmt(need)}`,
+      ...formatRows(state.items.need),
+      ``,
+      `▸ 生活享受｜${fmt(want)}`,
+      ...formatRows(state.items.want),
+      ``,
+      `▸ Future 將來｜${fmt(future)}`,
+      ...formatRows(state.items.future),
+      ``,
+      `📈【生命線推算】`,
+      `  ${proj.retireAge}歲累積：${fmtShort(proj.atRetireCur)}`,
+      `  照現況：${depTxt}`,
+      `  100歲規劃：${fmtShort(proj.endPlan)}`,
+      `  綠線模擬：${simTxt}`,
+      `  壓力設定：${togList}`,
+      ``,
+      `🧭【底氣快測｜${score} / 100】`,
+      `  階段定位：${sTitle}`,
+      ...qRows,
+      `━━━━━━━━━━━━━━`,
+      `Hi Ashley，想約你一齊拆解同規劃下一步 🌹`
+    ];
+    return lines.join('\n');
+  }
+
+  function copyTextFallback(text) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => {});
+      }
+    } catch (e) {}
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-9999px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    } catch (e) {}
+  }
+
+  function switchCurrency(target) {
+    if (state.currency === target) return;
+    const factor = target === 'USD' ? (1 / FX) : FX;
+    const convert = (v) => v > 0 ? Math.max(1, Math.round((v * factor) / 10) * 10) : 0;
+
+    state.currency = target;
+    state.salary = convert(state.salary);
+    state.otherIncome = convert(state.otherIncome);
+    state.currentSavings = convert(state.currentSavings);
+    state.annualTax = convert(state.annualTax);
+    state.planMonthlyAdd = convert(state.planMonthlyAdd);
+    ['need', 'want', 'future'].forEach(k => {
+      state.items[k].forEach(it => { it.val = convert(it.val); });
+    });
+
+    document.getElementById('btnHKD').classList.toggle('active', target === 'HKD');
+    document.getElementById('btnUSD').classList.toggle('active', target === 'USD');
+    document.querySelectorAll('.curr-sym').forEach(el => { el.textContent = sym(); });
+
+    syncBaseInputs();
+    renderPartList('need');
+    renderPartList('want');
+    renderPartList('future');
+    recalcAll();
+    showToast(`已切換至 ${target}（1 USD = 7.8 HKD）`);
+  }
+
+  function syncBaseInputs() {
+    document.getElementById('pname').value = state.name;
+    document.getElementById('page').value = state.age;
+    document.getElementById('pretire').value = state.retireAge;
+    document.getElementById('salary').value = state.salary > 0 ? state.salary.toLocaleString('en-US') : '';
+    document.getElementById('otherIncome').value = state.otherIncome > 0 ? state.otherIncome.toLocaleString('en-US') : '';
+    document.getElementById('currentSavings').value = state.currentSavings > 0 ? state.currentSavings.toLocaleString('en-US') : '';
+    document.getElementById('annualTax').value = state.annualTax > 0 ? state.annualTax.toLocaleString('en-US') : '';
+    const paEl = document.getElementById('planAddInput');
+    if (paEl) paEl.value = state.planMonthlyAdd > 0 ? state.planMonthlyAdd.toLocaleString('en-US') : '0';
+  }
+
+  function loadExample() {
+    const mult = state.currency === 'HKD' ? 1 : (1 / FX);
+    const r = (v) => Math.round((v * mult) / 10) * 10;
+
+    state.name = 'Alex';
+    state.age = 35;
+    state.retireAge = 65;
+    state.salary = r(55000);
+    state.otherIncome = r(5000);
+    state.currentSavings = r(500000);
+    state.taxManual = false;
+    state.annualTax = calcHKTaxAndMPF(state.salary).taxYear;
+    state.planMonthlyAdd = r(2000);
+    state.delayYears = 0;
+
+    state.items = {
+      need: DEFAULT_ITEMS.need.map(x => ({ ...x })),
+      want: DEFAULT_ITEMS.want.map(x => ({ ...x })),
+      future: DEFAULT_ITEMS.future.map(x => ({ ...x }))
+    };
+    state.items.need[0].val = r(1500);  // 衣
+    state.items.need[1].val = r(7500);  // 食
+    state.items.need[2].val = r(14000); // 住
+    state.items.need[3].val = r(1500);  // 行
+    state.items.need[4].val = r(1800);  // 雜費
+    state.items.need[5].val = r(500);   // 電話費
+    state.items.need[6].val = r(1200);  // 工具/Membership
+    state.items.need[7].val = r(3000);  // 保障
+    state.items.need[7].note = '醫療＋危疾';
+
+    state.items.want[0].val = r(2500);
+    state.items.want[1].val = r(2500);
+    state.items.want[2].val = r(2000);
+
+    state.items.future[0].val = r(10000);
+    state.items.future[1].val = r(6000);
+    state.items.future[2].val = r(2000);
+
+    state.manualAnswers = { q1: false, q2: false, q3: true, q4: false, q5: false };
+    state.answers = { q1: 0, q2: 0, q3: 1, q4: 1, q5: 0 };
+    state.inspectAge = 80;
+
+    syncBaseInputs();
+    renderPartList('need');
+    renderPartList('want');
+    renderPartList('future');
+    renderReflect();
+    recalcAll();
+    showToast('已載入 35 歲香港上班族示範例子');
+  }
+
+  function clearAll() {
+    state.name = '';
+    state.age = 35;
+    state.retireAge = 65;
+    state.salary = 0;
+    state.otherIncome = 0;
+    state.currentSavings = 0;
+    state.taxManual = false;
+    state.annualTax = 0;
+    state.planMonthlyAdd = 0;
+    state.delayYears = 0;
+    state.items = {
+      need: DEFAULT_ITEMS.need.map(x => ({ ...x })),
+      want: DEFAULT_ITEMS.want.map(x => ({ ...x })),
+      future: DEFAULT_ITEMS.future.map(x => ({ ...x }))
+    };
+    state.answers = { q1: null, q2: null, q3: null, q4: null, q5: null };
+    state.manualAnswers = { q1: false, q2: false, q3: false, q4: false, q5: false };
+    state.inspectAge = 65;
+    document.getElementById('previewBox').classList.remove('show');
+
+    syncBaseInputs();
+    renderPartList('need');
+    renderPartList('want');
+    renderPartList('future');
+    renderReflect();
+    recalcAll(true);
+    showToast('已清空所有數字，準備見下一位客');
+  }
+
+  function generateSummaryPNG() {
+    if (!lastCalc) return;
+    const c = document.getElementById('exportCanvas');
+    const ctx = c.getContext('2d');
+    const W = 1080, H = 1920;
+
+    // Background
+    ctx.fillStyle = '#181615';
+    ctx.fillRect(0, 0, W, H);
+
+
+
+    function roundRect(x, y, w, h, r, fill, stroke) {
+      ctx.beginPath();
+      ctx.roundRect(x, y, w, h, r);
+      if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+      if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = 2; ctx.stroke(); }
+    }
+
+    // Header (Left-aligned with official signature & top advisor contact info)
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#E3B65B';
+    ctx.font = 'bold 25px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText('浪漫的小漫🌹Ashley｜認可信託策劃師｜財務策劃師', 70, 80);
+
+    ctx.fillStyle = '#C7BEB3';
+    ctx.font = 'bold 22px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText('WhatsApp 預約拆解   ・   IG: @Klassy.ash', 70, 114);
+
+    const who = state.name.trim() || '專屬客戶';
+    ctx.fillStyle = '#F3EEE2';
+    ctx.font = 'bold 50px Georgia, serif';
+    ctx.fillText(`${who}（${lastCalc.proj.startAge} → ${lastCalc.proj.retireAge} 歲退休）`, 70, 178);
+
+    // Score Banner (Left-aligned)
+    roundRect(70, 210, 940, 230, 28, '#1A3327', '#E3B65B');
+
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#D2CBBF';
+    ctx.font = 'bold 26px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText('人生底氣指數', 112, 266);
+
+    ctx.fillStyle = '#F8E2B0';
+    ctx.font = 'bold 92px Georgia, serif';
+    ctx.fillText(`${lastCalc.score} / 100`, 112, 360);
+
+    ctx.fillStyle = '#F3EEE2';
+    ctx.font = 'bold 30px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText(lastCalc.sTitle, 112, 412);
+
+    // Monthly Breakdown Card + Donut
+    roundRect(70, 476, 940, 390, 28, '#221F1D', '#38332F');
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#F3EEE2';
+    ctx.font = 'bold 34px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText('每月現金流結構', 112, 538);
+
+    // Donut
+    const cx = 250, cy = 700, rad = 112;
+    const tot = Math.max(1, lastCalc.totalOut);
+    const segs = [
+      { v: lastCalc.need / tot, col: '#8AA2C8' },
+      { v: lastCalc.want / tot, col: '#D194A3' },
+      { v: lastCalc.future / tot, col: '#D6AB5E' }
+    ];
+    ctx.lineWidth = 34;
+    ctx.beginPath();
+    ctx.arc(cx, cy, rad, 0, Math.PI * 2);
+    ctx.strokeStyle = '#2B2838';
+    ctx.stroke();
+
+    let ang = -Math.PI / 2;
+    segs.forEach(s => {
+      if (s.v <= 0) return;
+      ctx.beginPath();
+      ctx.arc(cx, cy, rad, ang, ang + Math.PI * 2 * s.v);
+      ctx.strokeStyle = s.col;
+      ctx.stroke();
+      ang += Math.PI * 2 * s.v;
+    });
+
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#A8A194';
+    ctx.font = '24px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText('每月總轉出', cx, cy - 10);
+    ctx.fillStyle = '#F3EEE2';
+    ctx.font = 'bold 32px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText(fmtShort(lastCalc.totalOut), cx, cy + 32);
+
+    // Legend Right
+    ctx.textAlign = 'left';
+    const legItems = [
+      { lbl: '必需開支', amt: fmt(lastCalc.need), pct: Math.round((lastCalc.need / tot) * 100) + '%', col: '#8AA2C8', y: 615 },
+      { lbl: '生活享受', amt: fmt(lastCalc.want), pct: Math.round((lastCalc.want / tot) * 100) + '%', col: '#D194A3', y: 695 },
+      { lbl: 'Future 將來', amt: fmt(lastCalc.future), pct: Math.round((lastCalc.future / tot) * 100) + '%', col: '#D6AB5E', y: 775 }
+    ];
+    legItems.forEach(it => {
+      ctx.fillStyle = it.col;
+      ctx.beginPath(); ctx.arc(445, it.y - 8, 12, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#F3EEE2';
+      ctx.font = 'bold 30px "Helvetica Neue", Arial, sans-serif';
+      ctx.fillText(it.lbl, 474, it.y);
+      ctx.textAlign = 'right';
+      ctx.fillText(`${it.amt} (${it.pct})`, 965, it.y);
+      ctx.textAlign = 'left';
+    });
+
+    // Lifeline Chart Card
+    roundRect(70, 902, 940, 520, 28, '#221F1D', '#38332F');
+    ctx.fillStyle = '#F3EEE2';
+    ctx.font = 'bold 34px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText('人生生命線・戶口餘額對比（至 100 歲）', 112, 964);
+
+    // KPI strip
+    const kpis = [
+      { l: `${lastCalc.proj.retireAge} 歲累積`, v: fmtShort(lastCalc.proj.atRetireCur), col: '#F3EEE2', x: 112 },
+      { l: '儲蓄夠使到', v: lastCalc.proj.depleteAge ? `${lastCalc.proj.depleteAge} 歲需銜接` : '100 歲＋', col: lastCalc.proj.depleteAge ? '#DF825F' : '#55A684', x: 416 },
+      { l: '財庫傳承（100歲）', v: fmtShort(lastCalc.proj.endPlan), col: '#55A684', x: 720 }
+    ];
+    kpis.forEach(k => {
+      roundRect(k.x, 992, 260, 96, 16, '#181615', '#38332F');
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#A8A194';
+      ctx.font = '22px "Helvetica Neue", Arial, sans-serif';
+      ctx.fillText(k.l, k.x + 20, 1028);
+      ctx.fillStyle = k.col;
+      ctx.font = 'bold 30px "Helvetica Neue", Arial, sans-serif';
+      ctx.fillText(k.v, k.x + 20, 1070);
+    });
+
+    // Draw Curves on Canvas
+    const gx = 130, gy = 1120, gw = 820, gh = 240;
+    const pts = lastCalc.proj.points;
+    let maxV = 100000 * (state.currency === 'HKD' ? 1 : 1 / FX);
+    let minV = 0;
+    pts.forEach(p => {
+      maxV = Math.max(maxV, p.cur, p.plan);
+      minV = Math.min(minV, p.cur, p.plan);
+    });
+    minV = Math.max(minV, -maxV * 0.45);
+    maxV *= 1.12;
+    const rv = Math.max(1, maxV - minV);
+    const px = (a) => gx + ((a - lastCalc.proj.startAge) / Math.max(1, 100 - lastCalc.proj.startAge)) * gw;
+    const py = (v) => gy + ((maxV - Math.max(minV, Math.min(maxV, v))) / rv) * gh;
+
+    const y0 = py(0);
+    ctx.strokeStyle = '#5A556B';
+    ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(gx, y0); ctx.lineTo(gx + gw, y0); ctx.stroke();
+
+    // Planned curve
+    ctx.strokeStyle = '#55A684';
+    ctx.lineWidth = 6;
+    ctx.beginPath();
+    pts.forEach((p, i) => {
+      if (i === 0) ctx.moveTo(px(p.age), py(p.plan));
+      else ctx.lineTo(px(p.age), py(p.plan));
+    });
+    ctx.stroke();
+
+    // Current curve
+    ctx.strokeStyle = '#DF825F';
+    ctx.lineWidth = 6;
+    ctx.beginPath();
+    pts.forEach((p, i) => {
+      if (i === 0) ctx.moveTo(px(p.age), py(p.cur));
+      else ctx.lineTo(px(p.age), py(p.cur));
+    });
+    ctx.stroke();
+
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#A8A194';
+    ctx.font = 'bold 24px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText(`${lastCalc.proj.startAge}歲`, px(lastCalc.proj.startAge), gy + gh + 36);
+    ctx.fillStyle = '#E3B65B';
+    ctx.fillText(`${lastCalc.proj.retireAge}歲退休`, px(lastCalc.proj.retireAge), gy + gh + 36);
+    ctx.fillStyle = '#A8A194';
+    ctx.fillText('100歲', px(100), gy + gh + 36);
+
+    // Ashley Short Note & Branding Footer
+    roundRect(70, 1460, 940, 210, 28, '#221F1D', '#D6AB5E');
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#E3B65B';
+    ctx.font = 'bold 30px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText('Ashley 依漫短評', 112, 1520);
+
+    ctx.fillStyle = '#F3EEE2';
+    ctx.font = '28px "Helvetica Neue", Arial, sans-serif';
+    const noteText = lastCalc.aNote;
+    const chunk1 = noteText.slice(0, 27);
+    const chunk2 = noteText.slice(27, 56);
+    ctx.fillText(chunk1, 112, 1574);
+    if (chunk2) ctx.fillText(chunk2, 112, 1620);
+
+    // Bottom Brand Footer (Left-aligned official signature)
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#F8E2B0';
+    ctx.font = 'bold 27px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText('浪漫的小漫🌹Ashley｜認可信託策劃師｜財務策劃師', 70, 1768);
+    ctx.fillStyle = '#D2CBBF';
+    ctx.font = 'bold 26px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText('🌹 先把問題聊清楚，再決定下一步｜人・錢・生意・傳承', 70, 1816);
+    ctx.fillStyle = '#D6AB5E';
+    ctx.font = 'bold 24px "Helvetica Neue", Arial, sans-serif';
+    ctx.fillText('WhatsApp 預約拆解   ・   IG: @Klassy.ash', 70, 1866);
+
+    const dataUrl = c.toDataURL('image/png');
+    const prevImg = document.getElementById('previewImg');
+    prevImg.src = dataUrl;
+    document.getElementById('previewBox').classList.add('show');
+
+    try {
+      const a = document.createElement('a');
+      a.href = dataUrl;
+      a.download = `人生生命線_Summary_${who}.png`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    } catch (err) {
+      // Fallback preview already visible
+    }
+    showToast('Summary 圖已生成！可長按預覽圖儲存');
+  }
+
+  // Event Bindings
+  document.getElementById('pname').addEventListener('input', (e) => { state.name = e.target.value; recalcAll(true); });
+  document.getElementById('page').addEventListener('input', (e) => {
+    const v = parseNum(e.target.value);
+    if (v >= 18 && v <= 80) { state.age = v; renderReflect(); recalcAll(true); }
+  });
+  document.getElementById('pretire').addEventListener('input', (e) => {
+    const v = parseNum(e.target.value);
+    if (v >= 40 && v <= 85) { state.retireAge = v; renderReflect(); recalcAll(true); }
+  });
+
+  function bindMoney(id, key) {
+    const el = document.getElementById(id);
+    el.addEventListener('input', (e) => { state[key] = parseNum(e.target.value); recalcAll(); });
+    el.addEventListener('blur', (e) => { e.target.value = state[key] > 0 ? state[key].toLocaleString('en-US') : ''; });
+  }
+  const salInputEl = document.getElementById('salary');
+  salInputEl.addEventListener('input', (e) => {
+    state.salary = parseNum(e.target.value);
+    if (!state.taxManual) {
+      const est = calcHKTaxAndMPF(state.salary);
+      state.annualTax = est.taxYear;
+      const taxInp = document.getElementById('annualTax');
+      if (taxInp) taxInp.value = state.annualTax > 0 ? state.annualTax.toLocaleString('en-US') : '';
+    }
+    recalcAll();
+  });
+  salInputEl.addEventListener('blur', (e) => {
+    e.target.value = state.salary > 0 ? state.salary.toLocaleString('en-US') : '';
+  });
+
+  bindMoney('otherIncome', 'otherIncome');
+  bindMoney('currentSavings', 'currentSavings');
+
+  const taxInputEl = document.getElementById('annualTax');
+  taxInputEl.addEventListener('input', (e) => {
+    state.annualTax = parseNum(e.target.value);
+    state.taxManual = true;
+    recalcAll();
+  });
+  taxInputEl.addEventListener('blur', (e) => {
+    e.target.value = state.annualTax > 0 ? state.annualTax.toLocaleString('en-US') : '';
+  });
+
+  const btnTaxReset = document.getElementById('btnTaxReset');
+  if (btnTaxReset) {
+    btnTaxReset.addEventListener('click', () => {
+      state.taxManual = false;
+      const est = calcHKTaxAndMPF(state.salary);
+      state.annualTax = est.taxYear;
+      taxInputEl.value = state.annualTax > 0 ? state.annualTax.toLocaleString('en-US') : '';
+      recalcAll();
+    });
+  }
+
+  document.querySelectorAll('.add-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const part = btn.dataset.add;
+      state.items[part].push({ id: `c_${customCounter++}`, name: '', val: 0, custom: true });
+      renderPartList(part);
+    });
+  });
+
+  document.getElementById('ageSlider').addEventListener('input', (e) => {
+    state.inspectAge = parseInt(e.target.value, 10) || 65;
+    if (lastCalc) renderLifelineSVG(lastCalc.proj);
+  });
+
+  document.querySelectorAll('#jumpRow .jump-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (!lastCalc) return;
+      const p = lastCalc.proj;
+      const k = btn.dataset.jump;
+      let target = p.retireAge;
+      if (k === 'start') target = p.startAge;
+      else if (k === 'retire') target = p.retireAge;
+      else if (k === 'deplete') target = p.depleteAge || p.retireAge;
+      else target = parseInt(k, 10) || 85;
+      state.inspectAge = Math.min(100, Math.max(p.startAge, target));
+      document.getElementById('ageSlider').value = state.inspectAge;
+      renderLifelineSVG(p);
+    });
+  });
+
+  function bindToggle(id, key, onClass, label) {
+    const btn = document.getElementById(id);
+    btn.addEventListener('click', () => {
+      state.toggles[key] = !state.toggles[key];
+      const isOn = state.toggles[key];
+      btn.className = 'tog-btn' + (isOn ? ` ${onClass}` : '');
+      btn.lastElementChild.textContent = isOn ? 'ON' : 'OFF';
+      renderReflect();
+      recalcAll(false);
+      if (lastCalc && lastCalc.proj) {
+        const dep = lastCalc.proj.depleteAge ? `夠使到 ${lastCalc.proj.depleteAge} 歲` : '夠使到 100 歲＋';
+        showToast(`${label} ${isOn ? '已開啟' : '已關閉'}｜照現況${dep}`);
+      }
+    });
+  }
+  bindToggle('togMed', 'med', 'on-risk', '高齡醫療開支');
+  bindToggle('togInf', 'inf', 'on-risk', '通脹 3%');
+  bindToggle('togEarly', 'early', 'on-risk', '提早 5 年退休');
+  bindToggle('togPlan', 'plan', 'on-safe', '規劃線對比');
+
+  const planAddEl = document.getElementById('planAddInput');
+  if (planAddEl) {
+    planAddEl.addEventListener('input', () => {
+      state.planMonthlyAdd = parseNum(planAddEl.value);
+      recalcAll(true);
+    });
+    planAddEl.addEventListener('blur', () => {
+      planAddEl.value = state.planMonthlyAdd > 0 ? state.planMonthlyAdd.toLocaleString('en-US') : '0';
+    });
+  }
+  document.querySelectorAll('#planAddChips .ps-chip').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const baseAmt = parseInt(btn.dataset.add, 10) || 0;
+      const curUnit = state.currency === 'HKD' ? 1 : (1 / FX);
+      state.planMonthlyAdd = baseAmt === 0 ? 0 : Math.round((baseAmt * curUnit) / 10) * 10;
+      if (planAddEl) planAddEl.value = state.planMonthlyAdd > 0 ? state.planMonthlyAdd.toLocaleString('en-US') : '0';
+      recalcAll(true);
+    });
+  });
+  document.querySelectorAll('#delayRow .ps-delay-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.delayYears = parseInt(btn.dataset.delay, 10) || 0;
+      recalcAll(true);
+    });
+  });
+
+  ['igLinkTop', 'igLink'].forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.addEventListener('click', () => {
+      const report = buildFullReportText();
+      copyTextFallback(report);
+      const orig = el.textContent;
+      el.textContent = id === 'igLinkTop' ? '✓ 已複製，DM 貼上' : '✓ 已複製報告，直接貼上到 IG DM';
+      setTimeout(() => { el.textContent = orig; }, 3500);
+    });
+  });
+
+  document.getElementById('btnHKD').addEventListener('click', () => switchCurrency('HKD'));
+  document.getElementById('btnUSD').addEventListener('click', () => switchCurrency('USD'));
+  document.getElementById('btnExample').addEventListener('click', loadExample);
+  document.getElementById('btnClear').addEventListener('click', clearAll);
+  function refreshAllAndScore(scrollToSummary) {
+    // Blur active input so mobile keyboards dismiss and formatted values commit
+    if (document.activeElement && document.activeElement.tagName === 'INPUT') {
+      document.activeElement.blur();
+    }
+    // Re-sync live cash-flow & runway auto-scoring
+    state.manualAnswers.q1 = false;
+    state.manualAnswers.q2 = false;
+    state.manualAnswers.q4 = false;
+    state.manualAnswers.q5 = false;
+    recalcAll(false);
+
+    const scoreEl = document.getElementById('scoreNum');
+    if (scoreEl) {
+      scoreEl.classList.remove('score-pulse');
+      void scoreEl.offsetWidth;
+      scoreEl.classList.add('score-pulse');
+    }
+    if (scrollToSummary) {
+      const sumCard = document.getElementById('summaryCard');
+      if (sumCard) sumCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
+  document.getElementById('btnRecalcMain').addEventListener('click', () => refreshAllAndScore(true));
+  document.getElementById('btnRecalcTop').addEventListener('click', () => refreshAllAndScore(true));
+
+  // Pressing keyboard Enter in any input box commits & refreshes the entire page + score
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && e.target && e.target.tagName === 'INPUT') {
+      e.preventDefault();
+      refreshAllAndScore(false);
+    }
+  });
+
+  document.getElementById('btnDownload').addEventListener('click', generateSummaryPNG);
+
+  // Initial Boot with Example so user immediately sees rich charts
+  loadExample();
+})();
+</script>
+</body>
+</html>
