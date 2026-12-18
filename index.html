@@ -3527,7 +3527,19 @@
     }
   });
 
-  document.getElementById('btnDownload').addEventListener('click', generateSummaryPNG);
+  
+  async function downloadFullReport(){
+    const text=buildFullReportText()+"\n\n浪漫的小漫🌹Ashley｜認可信託策劃師｜財務策劃師\n🌹 先把問題聊清楚，再決定下一步｜人・錢・生意・傳承";
+    const lines=text.split("\n"); const W=1080,H=140+lines.length*44;
+    const c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
+    x.fillStyle='#FAF7F2'; x.fillRect(0,0,W,H); x.fillStyle='#1B1917'; x.textAlign='left';
+    lines.forEach((l,i)=>{x.font=(i==0?'bold 42px':'30px')+' "Helvetica Neue",Arial,sans-serif'; x.fillText(l,60,90+i*44);});
+    const url=URL.createObjectURL(await new Promise(r=>c.toBlob(r,'image/png')));
+    const a=document.createElement('a'); a.href=url; a.download='人生生命線_完整報告.png'; document.body.appendChild(a); a.click(); a.remove();
+    const prev=document.getElementById('previewImg'); if(prev){prev.src=url; document.getElementById('previewBox').classList.add('show');}
+  }
+
+  document.getElementById('btnDownload').addEventListener('click', downloadFullReport);
 
   // Initial Boot with Example so user immediately sees rich charts
   loadExample();
