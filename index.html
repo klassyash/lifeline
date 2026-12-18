@@ -3122,7 +3122,7 @@
     showToast('已清空所有數字，準備見下一位客');
   }
 
-  function generateSummaryPNG() {
+  async function generateSummaryPNG() {
     if (!lastCalc) return;
     const c = document.getElementById('exportCanvas');
     const ctx = c.getContext('2d');
@@ -3335,7 +3335,7 @@
 
     try {
       const a = document.createElement('a');
-      a.href = dataUrl;
+      a.href = URL.createObjectURL(await (await fetch(dataUrl)).blob());
       a.download = `人生生命線_Summary_${who}.png`;
       document.body.appendChild(a);
       a.click();
