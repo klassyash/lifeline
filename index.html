@@ -3539,7 +3539,7 @@
     const prev=document.getElementById('previewImg'); if(prev){prev.src=url; document.getElementById('previewBox').classList.add('show');}
   }
 
-  document.getElementById('btnDownload').addEventListener('click', downloadFullReport);
+  document.getElementById('btnDownload').addEventListener('click', generateSummaryPNG);
 
   // Initial Boot with Example so user immediately sees rich charts
   loadExample();
